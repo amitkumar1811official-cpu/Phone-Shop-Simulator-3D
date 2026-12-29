@@ -1,0 +1,5304 @@
+{
+ "generated": "2026-12-23 12:31:29",
+ "blenderVersion": "5.3.0",
+ "defaultShopName": "Phone Shop Simulator",
+ "coordinateSystem": "Blender: X east, Y north, Z up (metres). FBX exported Y-up for Unity.",
+ "objects": 2582,
+ "totalPolys": 765912,
+ "totalVerts": 1857801,
+ "materials": [
+  "CAR_Body_compact",
+  "CAR_Body_coupe",
+  "CAR_Body_hatchback",
+  "CAR_Body_minivan",
+  "CAR_Body_sedan",
+  "CAR_Body_sport",
+  "CAR_Body_suv",
+  "CAR_Body_wagon",
+  "CAR_Glass",
+  "CAR_Optics",
+  "CAR_Wheel_Wheel_A_Diffuse",
+  "CAR_Wheel_wheel_B_Diffuse",
+  "CAR_Wheel_wheel_C_Diffuse",
+  "CAR_Wheel_wheel_D_Diffuse",
+  "CAR_Wheel_wheel_E_Diffuse",
+  "CAR_Wheel_wheel_F_Diffuse",
+  "CAR_Wheel_wheel_H_Diffuse",
+  "USER_Oak_Leaves",
+  "USER_Oak_Trunk",
+  "ac_unit",
+  "asphalt",
+  "awning_blue",
+  "awning_green",
+  "awning_pink",
+  "awning_red",
+  "awning_yellow",
+  "black",
+  "blue",
+  "brass",
+  "brick_red",
+  "brightred",
+  "brown",
+  "cardboard",
+  "cardboard_plain",
+  "chrome",
+  "concrete",
+  "concrete_dark",
+  "corrugated_blue",
+  "corrugated_green",
+  "corrugated_grey",
+  "corrugated_red",
+  "cream",
+  "curb",
+  "darkbrown",
+  "darkgrey",
+  "direction_main",
+  "direction_market",
+  "direction_north",
+  "direction_shop",
+  "direction_station",
+  "direction_warehouse",
+  "dirt",
+  "emit_blue",
+  "emit_cool",
+  "emit_green",
+  "emit_headlight",
+  "emit_lamp",
+  "emit_orange",
+  "emit_red",
+  "emit_screen",
+  "emit_taillight",
+  "emit_warm",
+  "emit_white",
+  "fabric_beige",
+  "fabric_grey",
+  "fabric_maroon",
+  "fabric_teal",
+  "fabric_yellow",
+  "flower_pink",
+  "flower_yellow",
+  "glass",
+  "glass_blue",
+  "glass_dark",
+  "gold",
+  "grass",
+  "green",
+  "leaf",
+  "leaf_dark",
+  "leaf_light",
+  "lightblue",
+  "lightgreen",
+  "lightgrey",
+  "maroon",
+  "metal_dark",
+  "metal_steel",
+  "navy",
+  "orange",
+  "paint_green",
+  "paint_orange",
+  "paint_red",
+  "pink",
+  "plaster_blue",
+  "plaster_cream",
+  "plaster_grey",
+  "plaster_lavender",
+  "plaster_lemon",
+  "plaster_mint",
+  "plaster_ochre",
+  "plaster_peach",
+  "plaster_pink",
+  "plaster_red",
+  "plaster_sand",
+  "plaster_sky",
+  "plaster_terracotta",
+  "plaster_white",
+  "plaster_yellow",
+  "poster_5g",
+  "poster_accessories",
+  "poster_emi",
+  "poster_exchange",
+  "poster_repair",
+  "purple",
+  "red",
+  "road_black",
+  "road_white",
+  "road_yellow",
+  "roof_concrete",
+  "roof_terracotta",
+  "rubber",
+  "saffron",
+  "shutter",
+  "sidewalk",
+  "sign_accessories_header",
+  "sign_autostand",
+  "sign_balaji",
+  "sign_billing",
+  "sign_busstand",
+  "sign_display_header",
+  "sign_ganpati",
+  "sign_gokul",
+  "sign_hero_roof",
+  "sign_hero_shop",
+  "sign_hoarding_chai",
+  "sign_hoarding_jio",
+  "sign_hoarding_offer",
+  "sign_hospital",
+  "sign_house",
+  "sign_krishna",
+  "sign_mall",
+  "sign_mall_hoarding",
+  "sign_mandi",
+  "sign_park",
+  "sign_sai",
+  "sign_school",
+  "sign_shanti",
+  "sign_shop_autospares",
+  "sign_shop_chai",
+  "sign_shop_cyber",
+  "sign_shop_dhaba",
+  "sign_shop_furniture",
+  "sign_shop_general",
+  "sign_shop_kirana",
+  "sign_shop_medical",
+  "sign_shop_repair",
+  "sign_shop_salon",
+  "sign_shop_saree",
+  "sign_shop_sweets",
+  "sign_shop_sweets2",
+  "sign_stockroom",
+  "sign_warehouse",
+  "skin",
+  "skyblue",
+  "soil",
+  "solar",
+  "steel",
+  "stone_cladding",
+  "teal",
+  "terracotta",
+  "tile_bath_blue",
+  "tile_house_ivory",
+  "tile_kitchen",
+  "tile_shop_cream",
+  "tile_shop_grey",
+  "tile_terrace",
+  "water",
+  "water_plain",
+  "white",
+  "wood",
+  "wood_dark",
+  "wood_light",
+  "yellow"
+ ],
+ "materialCount": 181,
+ "boundsMin": [
+  -220.0,
+  -160.0,
+  -0.15
+ ],
+ "boundsMax": [
+  220.0,
+  160.0,
+  23.18
+ ],
+ "collections": {
+  "14_Apartments": {
+   "objects": 556,
+   "polys": 71796
+  },
+  "16_AutoStand": {
+   "objects": 159,
+   "polys": 6480
+  },
+  "12_BusStand": {
+   "objects": 79,
+   "polys": 4567
+  },
+  "02_Ground": {
+   "objects": 4,
+   "polys": 42
+  },
+  "10_Hospital": {
+   "objects": 101,
+   "polys": 5695
+  },
+  "06_HeroHouse": {
+   "objects": 179,
+   "polys": 8536
+  },
+  "17_Props": {
+   "objects": 139,
+   "polys": 28737
+  },
+  "09_Mall": {
+   "objects": 139,
+   "polys": 7703
+  },
+  "13_Mandi": {
+   "objects": 299,
+   "polys": 24252
+  },
+  "15_Park": {
+   "objects": 92,
+   "polys": 12073
+  },
+  "03_Roads": {
+   "objects": 10,
+   "polys": 2760
+  },
+  "18_RowHouses": {
+   "objects": 172,
+   "polys": 14412
+  },
+  "11_School": {
+   "objects": 92,
+   "polys": 6664
+  },
+  "08_ShopRows": {
+   "objects": 154,
+   "polys": 44754
+  },
+  "05_HeroShop": {
+   "objects": 146,
+   "polys": 5765
+  },
+  "04_Sidewalks": {
+   "objects": 4,
+   "polys": 720
+  },
+  "07_Warehouse": {
+   "objects": 117,
+   "polys": 11050
+  },
+  "19_UserTrees": {
+   "objects": 100,
+   "polys": 231579
+  },
+  "20_UserCars": {
+   "objects": 40,
+   "polys": 278327
+  }
+ },
+ "markerCount": 501,
+ "plots": {
+  "heroShop": [
+   34,
+   56,
+   11,
+   30
+  ],
+  "playerHouse": [
+   -68,
+   -48,
+   39,
+   57
+  ],
+  "playerYard": [
+   -70.4,
+   -45.6,
+   37.7,
+   59.4
+  ],
+  "warehouse": [
+   -132,
+   -102,
+   -42,
+   -14
+  ],
+  "mall": [
+   34,
+   66,
+   -52,
+   -16
+  ],
+  "mallParking": [
+   68,
+   90,
+   -62,
+   -14
+  ],
+  "park": [
+   -72,
+   -34,
+   -62,
+   -32
+  ],
+  "autoStand": [
+   -28,
+   -6,
+   -45,
+   -30
+  ],
+  "marketRow": [
+   -79,
+   9.6,
+   12.5,
+   29.5
+  ],
+  "southRow": [
+   -79,
+   9.6,
+   -28,
+   -12
+  ],
+  "busStand": [
+   105,
+   140,
+   -25,
+   -10
+  ],
+  "mandi": [
+   105.5,
+   143,
+   -62.5,
+   -27.5
+  ],
+  "hospital": [
+   106,
+   142,
+   42,
+   68
+  ],
+  "school": [
+   106,
+   142,
+   14,
+   38
+  ]
+ },
+ "roads": {
+  "mainBazaar": [
+   -150,
+   150,
+   -7,
+   7
+  ],
+  "northRing": [
+   -150,
+   150,
+   71,
+   81
+  ],
+  "southRing": [
+   -150,
+   150,
+   -79,
+   -69
+  ],
+  "stationRoad": [
+   -94,
+   -82,
+   -86,
+   88
+  ],
+  "marketRoad": [
+   12,
+   24,
+   -86,
+   88
+  ],
+  "eastRoad": [
+   93,
+   103,
+   -86,
+   88
+  ]
+ },
+ "keyMarkers": [
+  {
+   "name": "MARKER_AutoStand_Auto01",
+   "collection": "11_Markers",
+   "pos": [
+    -22.8,
+    -33.5,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Auto02",
+   "collection": "11_Markers",
+   "pos": [
+    -20.0,
+    -33.5,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Auto03",
+   "collection": "11_Markers",
+   "pos": [
+    -17.2,
+    -33.5,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Auto04",
+   "collection": "11_Markers",
+   "pos": [
+    -14.4,
+    -33.5,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Auto05",
+   "collection": "11_Markers",
+   "pos": [
+    -11.6,
+    -33.5,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Auto06",
+   "collection": "11_Markers",
+   "pos": [
+    -22.0,
+    -42.2,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Auto07",
+   "collection": "11_Markers",
+   "pos": [
+    -19.2,
+    -42.2,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Auto08",
+   "collection": "11_Markers",
+   "pos": [
+    -16.4,
+    -42.2,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Auto09",
+   "collection": "11_Markers",
+   "pos": [
+    -13.6,
+    -42.2,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -17.0,
+    -46.4,
+    0.36
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_AutoStand_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -17.0,
+    -45.15,
+    4.28
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Taxi1",
+   "collection": "11_Markers",
+   "pos": [
+    -9.85,
+    -41.85,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Taxi2",
+   "collection": "11_Markers",
+   "pos": [
+    -7.25,
+    -41.85,
+    0.46
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_TeaStall",
+   "collection": "11_Markers",
+   "pos": [
+    -8.35,
+    -35.65,
+    0.36
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_AutoStand_Wait",
+   "collection": "11_Markers",
+   "pos": [
+    -25.5,
+    -37.0,
+    0.46
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Balaji_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    38.35,
+    42.3,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Balaji_Gate",
+   "collection": "11_Markers",
+   "pos": [
+    38.35,
+    38.5,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Balaji_Name",
+   "collection": "11_Markers",
+   "pos": [
+    38.35,
+    44.3,
+    3.5
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Balaji_Parking",
+   "collection": "11_Markers",
+   "pos": [
+    38.35,
+    52.4,
+    0.12
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Balaji_Roof",
+   "collection": "11_Markers",
+   "pos": [
+    38.35,
+    52.4,
+    12.68
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Balaji_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    38.35,
+    43.8,
+    15.98
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Bench_01",
+   "collection": "11_Markers",
+   "pos": [
+    -50.0,
+    -9.25,
+    0.63
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Bench_02",
+   "collection": "11_Markers",
+   "pos": [
+    -30.0,
+    -9.25,
+    0.63
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Bench_03",
+   "collection": "11_Markers",
+   "pos": [
+    -12.0,
+    -9.25,
+    0.63
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Bench_04",
+   "collection": "11_Markers",
+   "pos": [
+    -60.0,
+    9.25,
+    0.63
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_BusQueue_1",
+   "collection": "11_Markers",
+   "pos": [
+    -42.0,
+    -9.0,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_BusQueue_2",
+   "collection": "11_Markers",
+   "pos": [
+    69.0,
+    9.0,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_BusStand_Bay1",
+   "collection": "11_Markers",
+   "pos": [
+    110.2,
+    -14.0,
+    0.2
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_BusStand_Bay2",
+   "collection": "11_Markers",
+   "pos": [
+    114.0,
+    -14.0,
+    0.2
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_BusStand_Bay3",
+   "collection": "11_Markers",
+   "pos": [
+    117.8,
+    -18.0,
+    0.2
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_BusStand_Enquiry",
+   "collection": "11_Markers",
+   "pos": [
+    133.0,
+    -20.3,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_BusStand_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    105.6,
+    -12.0,
+    0.2
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_BusStand_Shelter",
+   "collection": "11_Markers",
+   "pos": [
+    129.8,
+    -18.0,
+    0.24
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_BusStand_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    121.4,
+    -18.0,
+    5.3
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_DirectionBoard_01",
+   "collection": "11_Markers",
+   "pos": [
+    -79.4,
+    -9.3,
+    2.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_DirectionBoard_02",
+   "collection": "11_Markers",
+   "pos": [
+    -95.05,
+    -34.0,
+    2.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_DirectionBoard_03",
+   "collection": "11_Markers",
+   "pos": [
+    26.3,
+    9.6,
+    2.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_DirectionBoard_04",
+   "collection": "11_Markers",
+   "pos": [
+    -144.6,
+    -9.3,
+    2.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_DirectionBoard_05",
+   "collection": "11_Markers",
+   "pos": [
+    144.6,
+    9.3,
+    2.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_DirectionBoard_06",
+   "collection": "11_Markers",
+   "pos": [
+    10.95,
+    -48.5,
+    2.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_DisplaySlot_01",
+   "collection": "11_Markers",
+   "pos": [
+    45.45,
+    11.8,
+    1.24
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_02",
+   "collection": "11_Markers",
+   "pos": [
+    47.35,
+    11.8,
+    1.24
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_03",
+   "collection": "11_Markers",
+   "pos": [
+    49.2,
+    11.8,
+    1.24
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_04",
+   "collection": "11_Markers",
+   "pos": [
+    51.05,
+    11.8,
+    1.24
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_05",
+   "collection": "11_Markers",
+   "pos": [
+    52.9,
+    11.8,
+    1.24
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_06",
+   "collection": "11_Markers",
+   "pos": [
+    54.2,
+    11.8,
+    1.24
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_07",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    14.35,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_08",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    15.01,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_09",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    15.67,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_10",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    16.33,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_11",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    16.99,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_12",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    17.65,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_13",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    19.35,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_14",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    20.01,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_15",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    20.67,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_16",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    21.33,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_17",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    21.99,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_18",
+   "collection": "11_Markers",
+   "pos": [
+    34.82,
+    22.65,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_19",
+   "collection": "11_Markers",
+   "pos": [
+    55.18,
+    19.55,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_20",
+   "collection": "11_Markers",
+   "pos": [
+    55.18,
+    20.21,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_21",
+   "collection": "11_Markers",
+   "pos": [
+    55.18,
+    20.87,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_22",
+   "collection": "11_Markers",
+   "pos": [
+    55.18,
+    21.53,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_23",
+   "collection": "11_Markers",
+   "pos": [
+    55.18,
+    22.19,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_24",
+   "collection": "11_Markers",
+   "pos": [
+    55.18,
+    22.85,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_25",
+   "collection": "11_Markers",
+   "pos": [
+    35.54,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_26",
+   "collection": "11_Markers",
+   "pos": [
+    36.25,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_27",
+   "collection": "11_Markers",
+   "pos": [
+    36.95,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_28",
+   "collection": "11_Markers",
+   "pos": [
+    37.65,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_29",
+   "collection": "11_Markers",
+   "pos": [
+    38.35,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_30",
+   "collection": "11_Markers",
+   "pos": [
+    39.06,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_31",
+   "collection": "11_Markers",
+   "pos": [
+    49.04,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_32",
+   "collection": "11_Markers",
+   "pos": [
+    49.97,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_33",
+   "collection": "11_Markers",
+   "pos": [
+    50.9,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_34",
+   "collection": "11_Markers",
+   "pos": [
+    51.83,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_35",
+   "collection": "11_Markers",
+   "pos": [
+    52.76,
+    23.78,
+    1.8
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_36",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    14.2,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_37",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    14.9,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_38",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    15.6,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_39",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    16.3,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_40",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    17.0,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_41",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    17.55,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_42",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    19.4,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_43",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    20.1,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_44",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    20.8,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_45",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    21.5,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_46",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    22.2,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_47",
+   "collection": "11_Markers",
+   "pos": [
+    36.05,
+    22.75,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_48",
+   "collection": "11_Markers",
+   "pos": [
+    54.0,
+    19.5,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_49",
+   "collection": "11_Markers",
+   "pos": [
+    54.0,
+    20.25,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_50",
+   "collection": "11_Markers",
+   "pos": [
+    54.0,
+    21.0,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_51",
+   "collection": "11_Markers",
+   "pos": [
+    54.0,
+    21.75,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_52",
+   "collection": "11_Markers",
+   "pos": [
+    54.0,
+    22.5,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_53",
+   "collection": "11_Markers",
+   "pos": [
+    54.0,
+    23.0,
+    1.41
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_54",
+   "collection": "11_Markers",
+   "pos": [
+    43.1,
+    17.3,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_55",
+   "collection": "11_Markers",
+   "pos": [
+    43.85,
+    17.3,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_56",
+   "collection": "11_Markers",
+   "pos": [
+    44.6,
+    17.3,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_57",
+   "collection": "11_Markers",
+   "pos": [
+    45.35,
+    17.3,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_58",
+   "collection": "11_Markers",
+   "pos": [
+    46.1,
+    17.3,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_59",
+   "collection": "11_Markers",
+   "pos": [
+    46.85,
+    17.3,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_60",
+   "collection": "11_Markers",
+   "pos": [
+    43.1,
+    21.6,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_61",
+   "collection": "11_Markers",
+   "pos": [
+    43.85,
+    21.6,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_62",
+   "collection": "11_Markers",
+   "pos": [
+    44.6,
+    21.6,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_63",
+   "collection": "11_Markers",
+   "pos": [
+    45.35,
+    21.6,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_64",
+   "collection": "11_Markers",
+   "pos": [
+    46.1,
+    21.6,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_DisplaySlot_65",
+   "collection": "11_Markers",
+   "pos": [
+    46.85,
+    21.6,
+    1.47
+   ],
+   "display": "SINGLE_ARROW"
+  },
+  {
+   "name": "MARKER_Ganpati_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -102.0,
+    -54.0,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Ganpati_Gate",
+   "collection": "11_Markers",
+   "pos": [
+    -98.0,
+    -54.0,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Ganpati_Name",
+   "collection": "11_Markers",
+   "pos": [
+    -104.0,
+    -54.0,
+    3.5
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Ganpati_Parking",
+   "collection": "11_Markers",
+   "pos": [
+    -122.0,
+    -54.0,
+    0.12
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Ganpati_Roof",
+   "collection": "11_Markers",
+   "pos": [
+    -122.0,
+    -54.0,
+    15.68
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Ganpati_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -103.5,
+    -54.0,
+    18.98
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Gokul_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -115.0,
+    43.5,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Gokul_Gate",
+   "collection": "11_Markers",
+   "pos": [
+    -115.0,
+    40.0,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Gokul_Name",
+   "collection": "11_Markers",
+   "pos": [
+    -120.0,
+    45.5,
+    3.5
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Gokul_Parking",
+   "collection": "11_Markers",
+   "pos": [
+    -120.0,
+    56.0,
+    0.12
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Gokul_Roof",
+   "collection": "11_Markers",
+   "pos": [
+    -120.0,
+    56.0,
+    15.68
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Gokul_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -120.0,
+    45.0,
+    18.98
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hoarding_1",
+   "collection": "11_Markers",
+   "pos": [
+    -44.0,
+    86.5,
+    8.3
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hoarding_2",
+   "collection": "11_Markers",
+   "pos": [
+    42.0,
+    86.5,
+    8.3
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hoarding_3",
+   "collection": "11_Markers",
+   "pos": [
+    -22.0,
+    -85.5,
+    8.3
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hoarding_4",
+   "collection": "11_Markers",
+   "pos": [
+    54.0,
+    -85.5,
+    8.3
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hospital_Ambulance",
+   "collection": "11_Markers",
+   "pos": [
+    111.0,
+    36.6,
+    0.12
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hospital_ERDoor",
+   "collection": "11_Markers",
+   "pos": [
+    107.2,
+    46.4,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hospital_Emergency",
+   "collection": "11_Markers",
+   "pos": [
+    103.6,
+    46.4,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Hospital_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    103.6,
+    56.0,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Hospital_Lifts",
+   "collection": "11_Markers",
+   "pos": [
+    112.3,
+    56.0,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hospital_Lobby",
+   "collection": "11_Markers",
+   "pos": [
+    108.4,
+    56.0,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hospital_Reception",
+   "collection": "11_Markers",
+   "pos": [
+    109.8,
+    56.0,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hospital_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    105.7,
+    56.0,
+    12.7
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Hospital_SignWest",
+   "collection": "11_Markers",
+   "pos": [
+    105.9,
+    66.6,
+    0.1
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_HouseBed",
+   "collection": "11_Markers",
+   "pos": [
+    -65.6,
+    52.5,
+    0.88
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_HouseComputer",
+   "collection": "11_Markers",
+   "pos": [
+    -52.6,
+    56.0,
+    1.35
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_HouseEntrance",
+   "collection": "11_Markers",
+   "pos": [
+    -58.2,
+    38.55,
+    0.3
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_HouseGate",
+   "collection": "11_Markers",
+   "pos": [
+    -57.9,
+    37.4,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_HouseRoof",
+   "collection": "11_Markers",
+   "pos": [
+    -58.0,
+    50.0,
+    3.7
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_HouseSofa",
+   "collection": "11_Markers",
+   "pos": [
+    -63.4,
+    42.5,
+    0.75
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_HouseSpawn",
+   "collection": "11_Markers",
+   "pos": [
+    -58.2,
+    41.2,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_HouseYard",
+   "collection": "11_Markers",
+   "pos": [
+    -52.0,
+    39.0,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Junction_East",
+   "collection": "11_Markers",
+   "pos": [
+    98.0,
+    0.0,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Junction_Market",
+   "collection": "11_Markers",
+   "pos": [
+    18.0,
+    0.0,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Junction_Station",
+   "collection": "11_Markers",
+   "pos": [
+    -88.0,
+    0.0,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Krishna_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    67.4,
+    44.5,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Krishna_Gate",
+   "collection": "11_Markers",
+   "pos": [
+    67.45,
+    38.5,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Krishna_Name",
+   "collection": "11_Markers",
+   "pos": [
+    71.75,
+    46.5,
+    3.5
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Krishna_Parking",
+   "collection": "11_Markers",
+   "pos": [
+    71.75,
+    56.5,
+    0.12
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Krishna_Roof",
+   "collection": "11_Markers",
+   "pos": [
+    71.75,
+    56.5,
+    15.68
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Krishna_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    71.75,
+    46.0,
+    18.98
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallFoodCourt",
+   "collection": "11_Markers",
+   "pos": [
+    40.0,
+    -23.5,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallHoarding",
+   "collection": "11_Markers",
+   "pos": [
+    50.0,
+    -20.2,
+    17.31
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallInfoDesk",
+   "collection": "11_Markers",
+   "pos": [
+    50.0,
+    -22.4,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallLift1",
+   "collection": "11_Markers",
+   "pos": [
+    43.2,
+    -25.8,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallLift2",
+   "collection": "11_Markers",
+   "pos": [
+    50.0,
+    -25.8,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallLift3",
+   "collection": "11_Markers",
+   "pos": [
+    56.8,
+    -25.8,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallLifts",
+   "collection": "11_Markers",
+   "pos": [
+    50.0,
+    -24.9,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallLobby",
+   "collection": "11_Markers",
+   "pos": [
+    50.0,
+    -19.2,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car01",
+   "collection": "11_Markers",
+   "pos": [
+    70.9,
+    -59.225,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car02",
+   "collection": "11_Markers",
+   "pos": [
+    70.9,
+    -56.475,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car03",
+   "collection": "11_Markers",
+   "pos": [
+    70.9,
+    -50.975,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car04",
+   "collection": "11_Markers",
+   "pos": [
+    70.9,
+    -42.725,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car05",
+   "collection": "11_Markers",
+   "pos": [
+    70.9,
+    -39.975,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car06",
+   "collection": "11_Markers",
+   "pos": [
+    70.9,
+    -29.025,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car07",
+   "collection": "11_Markers",
+   "pos": [
+    70.9,
+    -23.525,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car08",
+   "collection": "11_Markers",
+   "pos": [
+    70.9,
+    -18.025,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car09",
+   "collection": "11_Markers",
+   "pos": [
+    86.9,
+    -59.225,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car10",
+   "collection": "11_Markers",
+   "pos": [
+    86.9,
+    -56.475,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car11",
+   "collection": "11_Markers",
+   "pos": [
+    86.9,
+    -50.975,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car12",
+   "collection": "11_Markers",
+   "pos": [
+    86.9,
+    -45.475,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car13",
+   "collection": "11_Markers",
+   "pos": [
+    86.9,
+    -37.225,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car14",
+   "collection": "11_Markers",
+   "pos": [
+    86.9,
+    -31.725,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car15",
+   "collection": "11_Markers",
+   "pos": [
+    86.9,
+    -26.225,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Car16",
+   "collection": "11_Markers",
+   "pos": [
+    86.9,
+    -20.725,
+    0.33
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_Center",
+   "collection": "11_Markers",
+   "pos": [
+    78.8,
+    -35.0,
+    0.28
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallParking_EntranceN",
+   "collection": "11_Markers",
+   "pos": [
+    78.8,
+    -14.6,
+    0.28
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_MallParking_EntranceS",
+   "collection": "11_Markers",
+   "pos": [
+    78.8,
+    -61.4,
+    0.28
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_MallParking_Walkway",
+   "collection": "11_Markers",
+   "pos": [
+    66.6,
+    -35.0,
+    0.28
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_MallShopLeft",
+   "collection": "11_Markers",
+   "pos": [
+    39.4,
+    -17.6,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallShopRight",
+   "collection": "11_Markers",
+   "pos": [
+    60.6,
+    -17.6,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MallSign",
+   "collection": "11_Markers",
+   "pos": [
+    50.0,
+    -15.6,
+    4.63
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mall_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    50.0,
+    -13.6,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Mandi_Aisle",
+   "collection": "11_Markers",
+   "pos": [
+    127.4,
+    -45.6,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mandi_Cart",
+   "collection": "11_Markers",
+   "pos": [
+    111.4,
+    -38.6,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mandi_Gate",
+   "collection": "11_Markers",
+   "pos": [
+    104.6,
+    -45.0,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Mandi_Office",
+   "collection": "11_Markers",
+   "pos": [
+    106.7,
+    -32.0,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mandi_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    105.7,
+    -45.0,
+    5.46
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mandi_StallE3",
+   "collection": "11_Markers",
+   "pos": [
+    130.6,
+    -45.6,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mandi_StallE5",
+   "collection": "11_Markers",
+   "pos": [
+    130.6,
+    -34.4,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mandi_StallW1",
+   "collection": "11_Markers",
+   "pos": [
+    124.2,
+    -56.8,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mandi_StallW3",
+   "collection": "11_Markers",
+   "pos": [
+    124.2,
+    -45.6,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mandi_Truck",
+   "collection": "11_Markers",
+   "pos": [
+    107.2,
+    -52.0,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Mandi_Weighbridge",
+   "collection": "11_Markers",
+   "pos": [
+    110.2,
+    -43.2,
+    0.34
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_MarketRow",
+   "collection": "11_Markers",
+   "pos": [
+    -34.0,
+    10.8,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Market_Chai_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -73.75,
+    11.6,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Market_Chai_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -73.75,
+    12.1,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Market_Kirana_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -61.5,
+    11.6,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Market_Kirana_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -61.5,
+    12.1,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Market_Medical_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -36.5,
+    11.6,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Market_Medical_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -36.5,
+    12.1,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Market_Repair_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -24.25,
+    11.6,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Market_Repair_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -24.25,
+    12.1,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Market_Salon_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -11.95,
+    11.6,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Market_Salon_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -11.95,
+    12.1,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Market_Saree_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -48.25,
+    11.6,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Market_Saree_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -48.25,
+    12.1,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Market_Sweets_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    1.6,
+    11.6,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Market_Sweets_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    1.6,
+    12.1,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_Bench_01",
+   "collection": "11_Markers",
+   "pos": [
+    -46.435,
+    -44.247,
+    0.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_Bench_02",
+   "collection": "11_Markers",
+   "pos": [
+    -50.598,
+    -39.704,
+    0.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_Bench_03",
+   "collection": "11_Markers",
+   "pos": [
+    -57.402,
+    -39.704,
+    0.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_Bench_04",
+   "collection": "11_Markers",
+   "pos": [
+    -61.565,
+    -44.247,
+    0.58
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -33.5,
+    -47.0,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Park_Fountain",
+   "collection": "11_Markers",
+   "pos": [
+    -54.0,
+    -47.0,
+    1.28
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_Gazebo",
+   "collection": "11_Markers",
+   "pos": [
+    -66.0,
+    -47.0,
+    0.89
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_Office",
+   "collection": "11_Markers",
+   "pos": [
+    -65.0,
+    -35.4,
+    0.46
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_Playground",
+   "collection": "11_Markers",
+   "pos": [
+    -42.7,
+    -57.6,
+    0.585
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -33.7,
+    -47.0,
+    4.38
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Park_SouthGate",
+   "collection": "11_Markers",
+   "pos": [
+    -54.0,
+    -62.4,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ROWH_MainNorthGap",
+   "collection": "11_Markers",
+   "pos": [
+    30.55,
+    11.8,
+    0.35
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ROWH_MainSouthW",
+   "collection": "11_Markers",
+   "pos": [
+    -141.75,
+    -12.6,
+    0.35
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ROWH_MarketNorth",
+   "collection": "11_Markers",
+   "pos": [
+    8.55,
+    52.75,
+    0.35
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ROWH_MarketSouth",
+   "collection": "11_Markers",
+   "pos": [
+    8.55,
+    -57.0,
+    0.35
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ROWH_NRingEast",
+   "collection": "11_Markers",
+   "pos": [
+    -9.0,
+    68.2,
+    0.35
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ROWH_NRingWest",
+   "collection": "11_Markers",
+   "pos": [
+    -84.75,
+    68.2,
+    0.35
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ROWH_StationGap",
+   "collection": "11_Markers",
+   "pos": [
+    -98.0,
+    35.8,
+    0.35
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ROWH_StationWest",
+   "collection": "11_Markers",
+   "pos": [
+    -98.0,
+    0.2,
+    0.35
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_SW_AutoSpares_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -70.75,
+    -11.1,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_SW_AutoSpares_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -70.75,
+    -11.6,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_SW_Cyber_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -14.2,
+    -11.1,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_SW_Cyber_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -14.2,
+    -11.6,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_SW_Dhaba_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -55.25,
+    -11.1,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_SW_Dhaba_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -55.25,
+    -11.6,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_SW_Furniture_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -40.75,
+    -11.1,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_SW_Furniture_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -40.75,
+    -11.6,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_SW_General_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    0.85,
+    -11.1,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_SW_General_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    0.85,
+    -11.6,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_SW_Sweets_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -27.0,
+    -11.1,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_SW_Sweets_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -27.0,
+    -11.6,
+    3.32
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Sai_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    74.25,
+    16.4,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Sai_Gate",
+   "collection": "11_Markers",
+   "pos": [
+    74.15,
+    12.5,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Sai_Name",
+   "collection": "11_Markers",
+   "pos": [
+    74.25,
+    18.4,
+    3.5
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Sai_Parking",
+   "collection": "11_Markers",
+   "pos": [
+    74.25,
+    24.1,
+    0.12
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Sai_Roof",
+   "collection": "11_Markers",
+   "pos": [
+    74.25,
+    24.1,
+    12.68
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Sai_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    74.25,
+    17.9,
+    15.98
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_School_Basketball",
+   "collection": "11_Markers",
+   "pos": [
+    133.8,
+    19.6,
+    0.1
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_School_Canopy",
+   "collection": "11_Markers",
+   "pos": [
+    126.0,
+    23.8,
+    4.1
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_School_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    126.0,
+    23.6,
+    0.1
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_School_Flag",
+   "collection": "11_Markers",
+   "pos": [
+    112.0,
+    17.4,
+    0.55
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_School_Gate",
+   "collection": "11_Markers",
+   "pos": [
+    104.0,
+    20.5,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_School_GatePillarN",
+   "collection": "11_Markers",
+   "pos": [
+    106.0,
+    23.4,
+    1.2
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_School_GatePillarS",
+   "collection": "11_Markers",
+   "pos": [
+    106.0,
+    17.6,
+    1.2
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_School_Playground",
+   "collection": "11_Markers",
+   "pos": [
+    124.0,
+    19.6,
+    0.1
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_School_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    109.7,
+    31.3,
+    6.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_School_Stage",
+   "collection": "11_Markers",
+   "pos": [
+    113.0,
+    16.6,
+    0.52
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Shanti_Entrance",
+   "collection": "11_Markers",
+   "pos": [
+    -114.25,
+    17.2,
+    0.22
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_Shanti_Gate",
+   "collection": "11_Markers",
+   "pos": [
+    -114.25,
+    13.0,
+    0.22
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Shanti_Name",
+   "collection": "11_Markers",
+   "pos": [
+    -119.0,
+    19.2,
+    3.5
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Shanti_Parking",
+   "collection": "11_Markers",
+   "pos": [
+    -119.0,
+    25.0,
+    0.12
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Shanti_Roof",
+   "collection": "11_Markers",
+   "pos": [
+    -119.0,
+    25.0,
+    12.68
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Shanti_Sign",
+   "collection": "11_Markers",
+   "pos": [
+    -119.0,
+    18.7,
+    15.98
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ShopComputer",
+   "collection": "11_Markers",
+   "pos": [
+    52.55,
+    14.1,
+    1.75
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_ShopCounterCustomer",
+   "collection": "11_Markers",
+   "pos": [
+    50.9,
+    14.6,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_ShopCounterStaff",
+   "collection": "11_Markers",
+   "pos": [
+    54.1,
+    14.5,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ShopDeliveryPoint",
+   "collection": "11_Markers",
+   "pos": [
+    41.0,
+    8.6,
+    0.04
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_ShopEntrance",
+   "collection": "11_Markers",
+   "pos": [
+    41.0,
+    9.7,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_ShopInside",
+   "collection": "11_Markers",
+   "pos": [
+    43.6,
+    13.0,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ShopRoofSign",
+   "collection": "11_Markers",
+   "pos": [
+    45.0,
+    12.3,
+    6.5
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_ShopSignCenter",
+   "collection": "11_Markers",
+   "pos": [
+    45.0,
+    10.4,
+    4.3
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_SouthRow",
+   "collection": "11_Markers",
+   "pos": [
+    -34.0,
+    -10.8,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Stockroom",
+   "collection": "11_Markers",
+   "pos": [
+    45.8,
+    26.8,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_StockroomDoor",
+   "collection": "11_Markers",
+   "pos": [
+    45.8,
+    24.49,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_East_1",
+   "collection": "11_Markers",
+   "pos": [
+    90.1,
+    8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_East_2",
+   "collection": "11_Markers",
+   "pos": [
+    105.9,
+    -8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_East_3",
+   "collection": "11_Markers",
+   "pos": [
+    105.9,
+    8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_East_4",
+   "collection": "11_Markers",
+   "pos": [
+    90.1,
+    -8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_Market_1",
+   "collection": "11_Markers",
+   "pos": [
+    8.9,
+    8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_Market_2",
+   "collection": "11_Markers",
+   "pos": [
+    27.1,
+    -8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_Market_3",
+   "collection": "11_Markers",
+   "pos": [
+    27.1,
+    8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_Market_4",
+   "collection": "11_Markers",
+   "pos": [
+    8.9,
+    -8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_Station_1",
+   "collection": "11_Markers",
+   "pos": [
+    -97.1,
+    8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_Station_2",
+   "collection": "11_Markers",
+   "pos": [
+    -78.9,
+    -8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_Station_3",
+   "collection": "11_Markers",
+   "pos": [
+    -78.9,
+    8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_Traffic_Station_4",
+   "collection": "11_Markers",
+   "pos": [
+    -97.1,
+    -8.95,
+    0.48
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseDispatchTable",
+   "collection": "11_Markers",
+   "pos": [
+    -106.2,
+    -22.5,
+    1.15
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_WarehouseDock",
+   "collection": "11_Markers",
+   "pos": [
+    -115.5,
+    -9.7,
+    0.28
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_WarehouseEntrance",
+   "collection": "11_Markers",
+   "pos": [
+    -115.5,
+    -12.8,
+    0.28
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_WarehouseForkliftLane",
+   "collection": "11_Markers",
+   "pos": [
+    -115.5,
+    -25.8,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseInside",
+   "collection": "11_Markers",
+   "pos": [
+    -115.5,
+    -17.2,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseOffice",
+   "collection": "11_Markers",
+   "pos": [
+    -127.6,
+    -18.2,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseOfficeChair",
+   "collection": "11_Markers",
+   "pos": [
+    -126.0,
+    -16.9,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseOfficeDoor",
+   "collection": "11_Markers",
+   "pos": [
+    -126.6,
+    -22.1,
+    0.25
+   ],
+   "display": "ARROWS"
+  },
+  {
+   "name": "MARKER_WarehouseOfficePC",
+   "collection": "11_Markers",
+   "pos": [
+    -126.0,
+    -15.45,
+    1.35
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehousePackedBoxes",
+   "collection": "11_Markers",
+   "pos": [
+    -106.2,
+    -21.6,
+    1.15
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehousePackingStaff",
+   "collection": "11_Markers",
+   "pos": [
+    -106.2,
+    -22.45,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseRack_01",
+   "collection": "11_Markers",
+   "pos": [
+    -122.5,
+    -40.2,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseRack_02",
+   "collection": "11_Markers",
+   "pos": [
+    -118.75,
+    -40.2,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseRack_03",
+   "collection": "11_Markers",
+   "pos": [
+    -115.0,
+    -40.2,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseRack_04",
+   "collection": "11_Markers",
+   "pos": [
+    -111.25,
+    -40.2,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseRack_05",
+   "collection": "11_Markers",
+   "pos": [
+    -103.5,
+    -36.5,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseRack_06",
+   "collection": "11_Markers",
+   "pos": [
+    -103.5,
+    -31.5,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseRack_07",
+   "collection": "11_Markers",
+   "pos": [
+    -130.4,
+    -34.0,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseRack_08",
+   "collection": "11_Markers",
+   "pos": [
+    -130.4,
+    -29.0,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseRack_09",
+   "collection": "11_Markers",
+   "pos": [
+    -121.5,
+    -27.6,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseRack_10",
+   "collection": "11_Markers",
+   "pos": [
+    -115.5,
+    -27.6,
+    0.25
+   ],
+   "display": "CUBE"
+  },
+  {
+   "name": "MARKER_WarehouseShutter",
+   "collection": "11_Markers",
+   "pos": [
+    -115.5,
+    -13.7,
+    4.4
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseSign",
+   "collection": "11_Markers",
+   "pos": [
+    -115.5,
+    -13.5,
+    5.7
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseSpawn",
+   "collection": "11_Markers",
+   "pos": [
+    -115.5,
+    -19.5,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseStorage",
+   "collection": "11_Markers",
+   "pos": [
+    -118.5,
+    -38.3,
+    0.25
+   ],
+   "display": "PLAIN_AXES"
+  },
+  {
+   "name": "MARKER_WarehouseTruckDock",
+   "collection": "11_Markers",
+   "pos": [
+    -115.5,
+    -10.2,
+    0.3
+   ],
+   "display": "ARROWS"
+  }
+ ],
+ "userAssets": {
+  "treeTotal": 100,
+  "treeTiers": {
+   "hero": 18,
+   "mid": 17,
+   "small": 59,
+   "tiny": 6
+  },
+  "treeTierSpec": {
+   "hero": {
+    "leafKeep": 0.075,
+    "leafScale": 2.8,
+    "trunkRatio": 0.018
+   },
+   "mid": {
+    "leafKeep": 0.045,
+    "leafScale": 3.1,
+    "trunkRatio": 0.01
+   },
+   "small": {
+    "leafKeep": 0.03,
+    "leafScale": 3.35,
+    "trunkRatio": 0.0065
+   },
+   "tiny": {
+    "leafKeep": 0.022,
+    "leafScale": 3.6,
+    "trunkRatio": 0.0045
+   }
+  },
+  "trees3D": [
+   {
+    "name": "TREE3D_Bazaar_01",
+    "tier": "hero",
+    "zone": "Bazaar",
+    "kind": "neem",
+    "pos": [
+     61.2,
+     14.2,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 6033
+   },
+   {
+    "name": "TREE3D_Bazaar_02",
+    "tier": "hero",
+    "zone": "Bazaar",
+    "kind": "gulmohar",
+    "pos": [
+     48.3,
+     40.2,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 6033
+   },
+   {
+    "name": "TREE3D_Bazaar_03",
+    "tier": "hero",
+    "zone": "Bazaar",
+    "kind": "neem",
+    "pos": [
+     56.7,
+     40.2,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 6033
+   },
+   {
+    "name": "TREE3D_Bazaar_04",
+    "tier": "hero",
+    "zone": "Bazaar",
+    "kind": "neem",
+    "pos": [
+     65.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 6033
+   },
+   {
+    "name": "TREE3D_Bazaar_05",
+    "tier": "hero",
+    "zone": "Bazaar",
+    "kind": "ashoka",
+    "pos": [
+     42.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 5415
+   },
+   {
+    "name": "TREE3D_E00_N00_01",
+    "tier": "small",
+    "zone": "E00_N00",
+    "kind": "gulmohar",
+    "pos": [
+     28.7,
+     40.2,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E00_N00_02",
+    "tier": "mid",
+    "zone": "E00_N00",
+    "kind": "neem",
+    "pos": [
+     10.95,
+     22.0,
+     0.19
+    ],
+    "scale": 0.88,
+    "tris": 3057
+   },
+   {
+    "name": "TREE3D_E00_N01_01",
+    "tier": "small",
+    "zone": "E00_N01",
+    "kind": "gulmohar",
+    "pos": [
+     4.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E00_N01_02",
+    "tier": "small",
+    "zone": "E00_N01",
+    "kind": "gulmohar",
+    "pos": [
+     32.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E00_N01_03",
+    "tier": "small",
+    "zone": "E00_N01",
+    "kind": "ashoka",
+    "pos": [
+     46.0,
+     69.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_E00_N01_04",
+    "tier": "small",
+    "zone": "E00_N01",
+    "kind": "neem",
+    "pos": [
+     10.95,
+     52.0,
+     0.19
+    ],
+    "scale": 0.88,
+    "tris": 2018
+   },
+   {
+    "name": "TREE3D_E00_S01_01",
+    "tier": "mid",
+    "zone": "E00_S01",
+    "kind": "ashoka",
+    "pos": [
+     10.95,
+     -26.0,
+     0.19
+    ],
+    "scale": 0.88,
+    "tris": 3057
+   },
+   {
+    "name": "TREE3D_E00_S02_01",
+    "tier": "small",
+    "zone": "E00_S02",
+    "kind": "ashoka",
+    "pos": [
+     4.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E00_S02_02",
+    "tier": "small",
+    "zone": "E00_S02",
+    "kind": "neem",
+    "pos": [
+     34.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E00_S02_03",
+    "tier": "small",
+    "zone": "E00_S02",
+    "kind": "neem",
+    "pos": [
+     46.0,
+     -67.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_E00_S02_04",
+    "tier": "small",
+    "zone": "E00_S02",
+    "kind": "ashoka",
+    "pos": [
+     10.95,
+     -50.0,
+     0.19
+    ],
+    "scale": 0.88,
+    "tris": 2018
+   },
+   {
+    "name": "TREE3D_E01_N00_01",
+    "tier": "small",
+    "zone": "E01_N00",
+    "kind": "neem",
+    "pos": [
+     86.3,
+     14.2,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E01_N00_02",
+    "tier": "small",
+    "zone": "E01_N00",
+    "kind": "neem",
+    "pos": [
+     86.3,
+     40.2,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E01_N00_03",
+    "tier": "mid",
+    "zone": "E01_N00",
+    "kind": "gulmohar",
+    "pos": [
+     78.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 3562
+   },
+   {
+    "name": "TREE3D_E01_N01_01",
+    "tier": "small",
+    "zone": "E01_N01",
+    "kind": "gulmohar",
+    "pos": [
+     56.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E01_N01_02",
+    "tier": "small",
+    "zone": "E01_N01",
+    "kind": "neem",
+    "pos": [
+     78.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E01_N01_03",
+    "tier": "small",
+    "zone": "E01_N01",
+    "kind": "ashoka",
+    "pos": [
+     72.0,
+     69.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_E01_S01_01",
+    "tier": "mid",
+    "zone": "E01_S01",
+    "kind": "ashoka",
+    "pos": [
+     62.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 3197
+   },
+   {
+    "name": "TREE3D_E01_S01_02",
+    "tier": "mid",
+    "zone": "E01_S01",
+    "kind": "ashoka",
+    "pos": [
+     78.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 3197
+   },
+   {
+    "name": "TREE3D_E01_S02_01",
+    "tier": "small",
+    "zone": "E01_S02",
+    "kind": "ashoka",
+    "pos": [
+     56.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E01_S02_02",
+    "tier": "small",
+    "zone": "E01_S02",
+    "kind": "neem",
+    "pos": [
+     78.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E01_S02_03",
+    "tier": "small",
+    "zone": "E01_S02",
+    "kind": "neem",
+    "pos": [
+     70.0,
+     -67.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_E02_N00_01",
+    "tier": "mid",
+    "zone": "E02_N00",
+    "kind": "neem",
+    "pos": [
+     118.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 3562
+   },
+   {
+    "name": "TREE3D_E02_N00_02",
+    "tier": "small",
+    "zone": "E02_N00",
+    "kind": "gulmohar",
+    "pos": [
+     138.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E02_N01_01",
+    "tier": "small",
+    "zone": "E02_N01",
+    "kind": "gulmohar",
+    "pos": [
+     112.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E02_N01_02",
+    "tier": "small",
+    "zone": "E02_N01",
+    "kind": "gulmohar",
+    "pos": [
+     136.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_E02_N01_03",
+    "tier": "small",
+    "zone": "E02_N01",
+    "kind": "ashoka",
+    "pos": [
+     116.0,
+     69.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_E02_N01_04",
+    "tier": "small",
+    "zone": "E02_N01",
+    "kind": "ashoka",
+    "pos": [
+     140.0,
+     69.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_E02_N01_05",
+    "tier": "small",
+    "zone": "E02_N01",
+    "kind": "neem",
+    "pos": [
+     104.9,
+     58.0,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E02_N01_06",
+    "tier": "small",
+    "zone": "E02_N01",
+    "kind": "neem",
+    "pos": [
+     104.9,
+     64.0,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E02_S01_01",
+    "tier": "tiny",
+    "zone": "E02_S01",
+    "kind": "neem",
+    "pos": [
+     127.0,
+     -9.4,
+     0.02
+    ],
+    "scale": 1.15,
+    "tris": 2468
+   },
+   {
+    "name": "TREE3D_E02_S01_02",
+    "tier": "tiny",
+    "zone": "E02_S01",
+    "kind": "gulmohar",
+    "pos": [
+     136.2,
+     -9.4,
+     0.02
+    ],
+    "scale": 1.0,
+    "tris": 1866
+   },
+   {
+    "name": "TREE3D_E02_S01_03",
+    "tier": "tiny",
+    "zone": "E02_S01",
+    "kind": "neem",
+    "pos": [
+     141.2,
+     -29.6,
+     0.14
+    ],
+    "scale": 1.15,
+    "tris": 2468
+   },
+   {
+    "name": "TREE3D_E02_S01_04",
+    "tier": "tiny",
+    "zone": "E02_S01",
+    "kind": "neem",
+    "pos": [
+     108.0,
+     -28.8,
+     0.02
+    ],
+    "scale": 1.0,
+    "tris": 1866
+   },
+   {
+    "name": "TREE3D_E02_S01_05",
+    "tier": "tiny",
+    "zone": "E02_S01",
+    "kind": "gulmohar",
+    "pos": [
+     132.0,
+     -28.6,
+     0.02
+    ],
+    "scale": 1.0,
+    "tris": 1866
+   },
+   {
+    "name": "TREE3D_E02_S01_06",
+    "tier": "mid",
+    "zone": "E02_S01",
+    "kind": "ashoka",
+    "pos": [
+     118.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 3197
+   },
+   {
+    "name": "TREE3D_E02_S01_07",
+    "tier": "small",
+    "zone": "E02_S01",
+    "kind": "neem",
+    "pos": [
+     136.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E02_S01_08",
+    "tier": "small",
+    "zone": "E02_S01",
+    "kind": "neem",
+    "pos": [
+     104.9,
+     -48.0,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E02_S01_09",
+    "tier": "small",
+    "zone": "E02_S01",
+    "kind": "neem",
+    "pos": [
+     104.9,
+     -28.0,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E02_S02_01",
+    "tier": "tiny",
+    "zone": "E02_S02",
+    "kind": "ashoka",
+    "pos": [
+     141.4,
+     -61.2,
+     0.14
+    ],
+    "scale": 1.0,
+    "tris": 1866
+   },
+   {
+    "name": "TREE3D_E02_S02_02",
+    "tier": "small",
+    "zone": "E02_S02",
+    "kind": "neem",
+    "pos": [
+     114.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E02_S02_03",
+    "tier": "small",
+    "zone": "E02_S02",
+    "kind": "ashoka",
+    "pos": [
+     140.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_E02_S02_04",
+    "tier": "small",
+    "zone": "E02_S02",
+    "kind": "neem",
+    "pos": [
+     116.0,
+     -67.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_House_01",
+    "tier": "hero",
+    "zone": "House",
+    "kind": "ashoka",
+    "pos": [
+     -58.0,
+     69.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 4830
+   },
+   {
+    "name": "TREE3D_House_02",
+    "tier": "hero",
+    "zone": "House",
+    "kind": "neem",
+    "pos": [
+     -80.9,
+     56.0,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 5415
+   },
+   {
+    "name": "TREE3D_Park_01",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "neem",
+    "pos": [
+     -58.5,
+     -36.5,
+     0.13
+    ],
+    "scale": 1.18,
+    "tris": 9308
+   },
+   {
+    "name": "TREE3D_Park_02",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "gulmohar",
+    "pos": [
+     -43.5,
+     -36.5,
+     0.13
+    ],
+    "scale": 1.08,
+    "tris": 7797
+   },
+   {
+    "name": "TREE3D_Park_03",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "palm",
+    "pos": [
+     -38.2,
+     -40.6,
+     0.13
+    ],
+    "scale": 1.0,
+    "tris": 6685
+   },
+   {
+    "name": "TREE3D_Park_04",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "ashoka",
+    "pos": [
+     -69.3,
+     -43.0,
+     0.13
+    ],
+    "scale": 1.05,
+    "tris": 7370
+   },
+   {
+    "name": "TREE3D_Park_05",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "neem",
+    "pos": [
+     -58.2,
+     -58.8,
+     0.13
+    ],
+    "scale": 1.18,
+    "tris": 9308
+   },
+   {
+    "name": "TREE3D_Park_06",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "palm",
+    "pos": [
+     -37.8,
+     -35.0,
+     0.13
+    ],
+    "scale": 0.95,
+    "tris": 6033
+   },
+   {
+    "name": "TREE3D_Park_07",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "gulmohar",
+    "pos": [
+     -70.0,
+     -59.6,
+     0.13
+    ],
+    "scale": 0.92,
+    "tris": 5658
+   },
+   {
+    "name": "TREE3D_Park_08",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "ashoka",
+    "pos": [
+     -43.2,
+     -41.6,
+     0.13
+    ],
+    "scale": 0.92,
+    "tris": 5658
+   },
+   {
+    "name": "TREE3D_Park_09",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "palm",
+    "pos": [
+     -36.2,
+     -33.6,
+     0.13
+    ],
+    "scale": 0.86,
+    "tris": 4944
+   },
+   {
+    "name": "TREE3D_Park_10",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "neem",
+    "pos": [
+     -62.5,
+     -34.3,
+     0.13
+    ],
+    "scale": 0.95,
+    "tris": 6033
+   },
+   {
+    "name": "TREE3D_Park_11",
+    "tier": "hero",
+    "zone": "Park",
+    "kind": "neem",
+    "pos": [
+     -35.6,
+     -59.4,
+     0.13
+    ],
+    "scale": 0.9,
+    "tris": 5415
+   },
+   {
+    "name": "TREE3D_W01_N00_01",
+    "tier": "mid",
+    "zone": "W01_N00",
+    "kind": "neem",
+    "pos": [
+     -32.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 3562
+   },
+   {
+    "name": "TREE3D_W01_N00_02",
+    "tier": "mid",
+    "zone": "W01_N00",
+    "kind": "neem",
+    "pos": [
+     -14.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 3562
+   },
+   {
+    "name": "TREE3D_W01_N01_01",
+    "tier": "small",
+    "zone": "W01_N01",
+    "kind": "neem",
+    "pos": [
+     -46.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W01_N01_02",
+    "tier": "small",
+    "zone": "W01_N01",
+    "kind": "neem",
+    "pos": [
+     -22.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W01_N01_03",
+    "tier": "small",
+    "zone": "W01_N01",
+    "kind": "ashoka",
+    "pos": [
+     -34.0,
+     69.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_W01_S01_01",
+    "tier": "mid",
+    "zone": "W01_S01",
+    "kind": "ashoka",
+    "pos": [
+     -46.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 3197
+   },
+   {
+    "name": "TREE3D_W01_S01_02",
+    "tier": "mid",
+    "zone": "W01_S01",
+    "kind": "neem",
+    "pos": [
+     -28.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 3197
+   },
+   {
+    "name": "TREE3D_W01_S01_03",
+    "tier": "mid",
+    "zone": "W01_S01",
+    "kind": "ashoka",
+    "pos": [
+     -10.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 3197
+   },
+   {
+    "name": "TREE3D_W01_S02_01",
+    "tier": "small",
+    "zone": "W01_S02",
+    "kind": "neem",
+    "pos": [
+     -42.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_W01_S02_02",
+    "tier": "small",
+    "zone": "W01_S02",
+    "kind": "ashoka",
+    "pos": [
+     -16.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_W01_S02_03",
+    "tier": "small",
+    "zone": "W01_S02",
+    "kind": "neem",
+    "pos": [
+     -40.0,
+     -67.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_W02_N00_01",
+    "tier": "mid",
+    "zone": "W02_N00",
+    "kind": "neem",
+    "pos": [
+     -68.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 3562
+   },
+   {
+    "name": "TREE3D_W02_N00_02",
+    "tier": "mid",
+    "zone": "W02_N00",
+    "kind": "neem",
+    "pos": [
+     -50.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 3562
+   },
+   {
+    "name": "TREE3D_W02_N00_03",
+    "tier": "mid",
+    "zone": "W02_N00",
+    "kind": "neem",
+    "pos": [
+     -80.9,
+     26.0,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 3197
+   },
+   {
+    "name": "TREE3D_W02_N01_01",
+    "tier": "small",
+    "zone": "W02_N01",
+    "kind": "gulmohar",
+    "pos": [
+     -96.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W02_N01_02",
+    "tier": "small",
+    "zone": "W02_N01",
+    "kind": "neem",
+    "pos": [
+     -70.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W02_S01_01",
+    "tier": "mid",
+    "zone": "W02_S01",
+    "kind": "ashoka",
+    "pos": [
+     -66.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 3197
+   },
+   {
+    "name": "TREE3D_W02_S01_02",
+    "tier": "mid",
+    "zone": "W02_S01",
+    "kind": "neem",
+    "pos": [
+     -80.9,
+     -26.0,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 3197
+   },
+   {
+    "name": "TREE3D_W02_S02_01",
+    "tier": "small",
+    "zone": "W02_S02",
+    "kind": "ashoka",
+    "pos": [
+     -68.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_W02_S02_02",
+    "tier": "small",
+    "zone": "W02_S02",
+    "kind": "neem",
+    "pos": [
+     -70.0,
+     -67.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_W02_S02_03",
+    "tier": "small",
+    "zone": "W02_S02",
+    "kind": "neem",
+    "pos": [
+     -80.9,
+     -52.0,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_W03_N00_01",
+    "tier": "small",
+    "zone": "W03_N00",
+    "kind": "neem",
+    "pos": [
+     -140.3,
+     41.7,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_N00_02",
+    "tier": "small",
+    "zone": "W03_N00",
+    "kind": "neem",
+    "pos": [
+     -99.7,
+     41.7,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_N00_03",
+    "tier": "small",
+    "zone": "W03_N00",
+    "kind": "gulmohar",
+    "pos": [
+     -138.3,
+     14.7,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_N00_04",
+    "tier": "small",
+    "zone": "W03_N00",
+    "kind": "gulmohar",
+    "pos": [
+     -99.7,
+     14.7,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_N00_05",
+    "tier": "small",
+    "zone": "W03_N00",
+    "kind": "neem",
+    "pos": [
+     -128.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_N00_06",
+    "tier": "small",
+    "zone": "W03_N00",
+    "kind": "neem",
+    "pos": [
+     -112.0,
+     8.95,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_N01_01",
+    "tier": "small",
+    "zone": "W03_N01",
+    "kind": "neem",
+    "pos": [
+     -138.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_N01_02",
+    "tier": "small",
+    "zone": "W03_N01",
+    "kind": "neem",
+    "pos": [
+     -114.0,
+     82.2,
+     0.19
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_N01_03",
+    "tier": "small",
+    "zone": "W03_N01",
+    "kind": "ashoka",
+    "pos": [
+     -140.0,
+     69.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_W03_N01_04",
+    "tier": "small",
+    "zone": "W03_N01",
+    "kind": "ashoka",
+    "pos": [
+     -110.0,
+     69.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_W03_S01_01",
+    "tier": "small",
+    "zone": "W03_S01",
+    "kind": "ashoka",
+    "pos": [
+     -134.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_W03_S01_02",
+    "tier": "small",
+    "zone": "W03_S01",
+    "kind": "ashoka",
+    "pos": [
+     -114.0,
+     -8.95,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_W03_S02_01",
+    "tier": "small",
+    "zone": "W03_S02",
+    "kind": "ashoka",
+    "pos": [
+     -140.3,
+     -62.3,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_S02_02",
+    "tier": "small",
+    "zone": "W03_S02",
+    "kind": "ashoka",
+    "pos": [
+     -99.7,
+     -62.3,
+     0.1
+    ],
+    "scale": 0.95,
+    "tris": 2352
+   },
+   {
+    "name": "TREE3D_W03_S02_03",
+    "tier": "small",
+    "zone": "W03_S02",
+    "kind": "neem",
+    "pos": [
+     -138.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_W03_S02_04",
+    "tier": "small",
+    "zone": "W03_S02",
+    "kind": "neem",
+    "pos": [
+     -114.0,
+     -80.3,
+     0.19
+    ],
+    "scale": 0.9,
+    "tris": 2111
+   },
+   {
+    "name": "TREE3D_W03_S02_05",
+    "tier": "small",
+    "zone": "W03_S02",
+    "kind": "neem",
+    "pos": [
+     -124.0,
+     -67.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   },
+   {
+    "name": "TREE3D_W03_S02_06",
+    "tier": "small",
+    "zone": "W03_S02",
+    "kind": "neem",
+    "pos": [
+     -106.0,
+     -67.7,
+     0.19
+    ],
+    "scale": 0.85,
+    "tris": 1883
+   }
+  ],
+  "carCount": 40,
+  "cars": [
+   {
+    "name": "CAR_HOSP_Ambulance",
+    "model": "minivan",
+    "style": "van",
+    "color": "white",
+    "pos": [
+     110.6,
+     40.0,
+     0.0
+    ],
+    "yaw": 0.0
+   },
+   {
+    "name": "CAR_APT_Gokul_Parking",
+    "model": "compact",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     -118.15,
+     48.5,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_APT_Gokul_Parking_2",
+    "model": "sport",
+    "style": "sedan",
+    "color": "skyblue",
+    "pos": [
+     -111.85,
+     48.5,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_APT_Shanti_Parking",
+    "model": "coupe",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     -117.4,
+     22.2,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_APT_Shanti_Parking_2",
+    "model": "sport",
+    "style": "sedan",
+    "color": "red",
+    "pos": [
+     -111.1,
+     22.2,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_APT_Ganpati_Parking",
+    "model": "compact",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     -101.0,
+     -57.15,
+     0.16
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_APT_Ganpati_Parking_2",
+    "model": "sport",
+    "style": "sedan",
+    "color": "lightgrey",
+    "pos": [
+     -101.0,
+     -50.85,
+     0.16
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_APT_Sai_Parking",
+    "model": "wagon",
+    "style": "sedan",
+    "color": "skyblue",
+    "pos": [
+     71.1,
+     21.4,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_APT_Sai_Parking_2",
+    "model": "wagon",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     77.4,
+     21.4,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_APT_Balaji_Parking",
+    "model": "compact",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     35.2,
+     47.3,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_APT_Balaji_Parking_2",
+    "model": "sport",
+    "style": "sedan",
+    "color": "orange",
+    "pos": [
+     41.5,
+     47.3,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_APT_Krishna_Parking",
+    "model": "wagon",
+    "style": "sedan",
+    "color": "navy",
+    "pos": [
+     64.25,
+     49.5,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_APT_Krishna_Parking_2",
+    "model": "wagon",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     70.55,
+     49.5,
+     0.16
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_AUTOSTAND_Taxi1",
+    "model": "compact",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     -9.85,
+     -41.85,
+     0.06
+    ],
+    "yaw": -1.571
+   },
+   {
+    "name": "CAR_AUTOSTAND_Taxi2",
+    "model": "sedan",
+    "style": "sedan",
+    "color": "yellow",
+    "pos": [
+     -7.25,
+     -41.85,
+     0.06
+    ],
+    "yaw": -1.571
+   },
+   {
+    "name": "CAR_MALLPARK_Car01",
+    "model": "coupe",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     70.9,
+     -59.23,
+     0.03
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_MALLPARK_Car02",
+    "model": "compact",
+    "style": "hatch",
+    "color": "red",
+    "pos": [
+     70.9,
+     -56.48,
+     0.03
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_MALLPARK_Car03",
+    "model": "suv",
+    "style": "suv",
+    "color": "skyblue",
+    "pos": [
+     70.9,
+     -50.98,
+     0.03
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_MALLPARK_Car04",
+    "model": "sport",
+    "style": "sedan",
+    "color": "cream",
+    "pos": [
+     70.9,
+     -42.73,
+     0.03
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_MALLPARK_Car05",
+    "model": "hatchback",
+    "style": "hatch",
+    "color": "darkgrey",
+    "pos": [
+     70.9,
+     -39.98,
+     0.03
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_MALLPARK_Car06",
+    "model": "coupe",
+    "style": "sedan",
+    "color": "teal",
+    "pos": [
+     70.9,
+     -29.02,
+     0.03
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_MALLPARK_Car07",
+    "model": "suv",
+    "style": "suv",
+    "color": "maroon",
+    "pos": [
+     70.9,
+     -23.52,
+     0.03
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_MALLPARK_Car08",
+    "model": "compact",
+    "style": "hatch",
+    "color": "white",
+    "pos": [
+     70.9,
+     -18.02,
+     0.03
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_MALLPARK_Car09",
+    "model": "suv",
+    "style": "sedan",
+    "color": "darkgrey",
+    "pos": [
+     86.9,
+     -59.23,
+     0.03
+    ],
+    "yaw": 0.0
+   },
+   {
+    "name": "CAR_MALLPARK_Car10",
+    "model": "suv",
+    "style": "suv",
+    "color": "white",
+    "pos": [
+     86.9,
+     -56.48,
+     0.03
+    ],
+    "yaw": 0.0
+   },
+   {
+    "name": "CAR_MALLPARK_Car11",
+    "model": "sport",
+    "style": "sedan",
+    "color": "red",
+    "pos": [
+     86.9,
+     -50.98,
+     0.03
+    ],
+    "yaw": 0.0
+   },
+   {
+    "name": "CAR_MALLPARK_Car12",
+    "model": "compact",
+    "style": "hatch",
+    "color": "skyblue",
+    "pos": [
+     86.9,
+     -45.48,
+     0.03
+    ],
+    "yaw": 0.0
+   },
+   {
+    "name": "CAR_MALLPARK_Car13",
+    "model": "coupe",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     86.9,
+     -37.23,
+     0.03
+    ],
+    "yaw": 0.0
+   },
+   {
+    "name": "CAR_MALLPARK_Car14",
+    "model": "compact",
+    "style": "hatch",
+    "color": "maroon",
+    "pos": [
+     86.9,
+     -31.73,
+     0.03
+    ],
+    "yaw": 0.0
+   },
+   {
+    "name": "CAR_MALLPARK_Car15",
+    "model": "suv",
+    "style": "suv",
+    "color": "cream",
+    "pos": [
+     86.9,
+     -26.23,
+     0.03
+    ],
+    "yaw": 0.0
+   },
+   {
+    "name": "CAR_MALLPARK_Car16",
+    "model": "sport",
+    "style": "sedan",
+    "color": "teal",
+    "pos": [
+     86.9,
+     -20.73,
+     0.03
+    ],
+    "yaw": 0.0
+   },
+   {
+    "name": "CAR_PROPS_Parked_MarketCar1",
+    "model": "coupe",
+    "style": "sedan",
+    "color": "white",
+    "pos": [
+     22.9,
+     -50.0,
+     0.026
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_PROPS_Parked_MarketCar2",
+    "model": "compact",
+    "style": "hatch",
+    "color": "blue",
+    "pos": [
+     22.9,
+     -56.4,
+     0.026
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_PROPS_Parked_StationCar1",
+    "model": "minivan",
+    "style": "van",
+    "color": "white",
+    "pos": [
+     -93.1,
+     -24.0,
+     0.026
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_PROPS_Parked_StationCar2",
+    "model": "suv",
+    "style": "suv",
+    "color": "darkgrey",
+    "pos": [
+     -93.1,
+     -31.0,
+     0.026
+    ],
+    "yaw": 1.571
+   },
+   {
+    "name": "CAR_PROPS_Parked_EastCar1",
+    "model": "wagon",
+    "style": "sedan",
+    "color": "skyblue",
+    "pos": [
+     93.9,
+     50.0,
+     0.026
+    ],
+    "yaw": -1.571
+   },
+   {
+    "name": "CAR_PROPS_Parked_EastCar2",
+    "model": "hatchback",
+    "style": "hatch",
+    "color": "yellow",
+    "pos": [
+     93.9,
+     56.0,
+     0.026
+    ],
+    "yaw": -1.571
+   },
+   {
+    "name": "CAR_PROPS_Parked_NRingCar1",
+    "model": "sport",
+    "style": "sedan",
+    "color": "maroon",
+    "pos": [
+     40.0,
+     72.1,
+     0.022
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_PROPS_Parked_NRingCar2",
+    "model": "compact",
+    "style": "hatch",
+    "color": "white",
+    "pos": [
+     34.0,
+     72.1,
+     0.022
+    ],
+    "yaw": 3.142
+   },
+   {
+    "name": "CAR_PROPS_Parked_MainCar1",
+    "model": "compact",
+    "style": "hatch",
+    "color": "teal",
+    "pos": [
+     64.0,
+     -5.85,
+     0.02
+    ],
+    "yaw": 3.142
+   }
+  ],
+  "carModelsUsed": [
+   "compact",
+   "coupe",
+   "hatchback",
+   "minivan",
+   "sedan",
+   "sport",
+   "suv",
+   "wagon"
+  ]
+ }
+}

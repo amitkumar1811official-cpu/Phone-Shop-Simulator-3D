@@ -1,0 +1,4237 @@
+{
+ "materials": [
+  {
+   "name": "CAR_Body_compact",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.38,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #8",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/CompactBlue.png",
+   "imageBasename": "CompactBlue.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Body_coupe",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.38,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #8.001",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/source/CoupeGreen.png",
+   "imageBasename": "CoupeGreen.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Body_hatchback",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.38,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #8.002",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/source/HatchbackBlue.png",
+   "imageBasename": "HatchbackBlue.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Body_minivan",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.38,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #8.003",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/MinivanRed.png",
+   "imageBasename": "MinivanRed.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Body_sedan",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.38,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #8.006",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/source/SedanBlue.png",
+   "imageBasename": "SedanBlue.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Body_sport",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.38,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #8.007",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/SportRed.png",
+   "imageBasename": "SportRed.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Body_suv",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.38,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #8.008",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/source/SUVWhite.png",
+   "imageBasename": "SUVWhite.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Body_wagon",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.38,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #8.009",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/source/WagonGrey.png",
+   "imageBasename": "WagonGrey.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Glass",
+   "baseColor": [
+    0.035,
+    0.055,
+    0.075,
+    1.0
+   ],
+   "roughness": 0.12,
+   "metallic": 0.25,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Optics",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.22,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.1,
+   "alpha": 1.0,
+   "image": "Map #9",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/lights.jpg",
+   "imageBasename": "lights.jpg",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Wheel_Wheel_A_Diffuse",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #10.006",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/Wheel_A_Diffuse.png",
+   "imageBasename": "Wheel_A_Diffuse.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Wheel_wheel_B_Diffuse",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #10.002",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/wheel_B_Diffuse.png",
+   "imageBasename": "wheel_B_Diffuse.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Wheel_wheel_C_Diffuse",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #10",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/wheel_C_Diffuse.png",
+   "imageBasename": "wheel_C_Diffuse.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Wheel_wheel_D_Diffuse",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #10.003",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/wheel_D_Diffuse.png",
+   "imageBasename": "wheel_D_Diffuse.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Wheel_wheel_E_Diffuse",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #10.005",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/wheel_E_Diffuse.png",
+   "imageBasename": "wheel_E_Diffuse.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Wheel_wheel_F_Diffuse",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #10.001",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/source/wheel_F_Diffuse.png",
+   "imageBasename": "wheel_F_Diffuse.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "CAR_Wheel_wheel_H_Diffuse",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "Map #10.007",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../../Models/car-pack/textures/wheel_H_Diffuse.png",
+   "imageBasename": "wheel_H_Diffuse.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "USER_Oak_Leaves",
+   "baseColor": [
+    0.215,
+    0.47,
+    0.145,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "USER_Oak_Trunk",
+   "baseColor": [
+    0.33,
+    0.205,
+    0.115,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "ac_unit",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "ac_unit.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/ac_unit.png",
+   "imageBasename": "ac_unit.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "asphalt",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "asphalt.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/asphalt.png",
+   "imageBasename": "asphalt.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "awning_blue",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "awning_blue.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/awning_blue.png",
+   "imageBasename": "awning_blue.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "awning_green",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "awning_green.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/awning_green.png",
+   "imageBasename": "awning_green.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "awning_pink",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "awning_pink.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/awning_pink.png",
+   "imageBasename": "awning_pink.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "awning_red",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "awning_red.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/awning_red.png",
+   "imageBasename": "awning_red.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "awning_yellow",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "awning_yellow.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/awning_yellow.png",
+   "imageBasename": "awning_yellow.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "black",
+   "baseColor": [
+    0.025,
+    0.028,
+    0.032,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "blue",
+   "baseColor": [
+    0.08,
+    0.28,
+    0.62,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "brass",
+   "baseColor": [
+    0.72,
+    0.52,
+    0.18,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.85,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "brick_red",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "brick_red.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/brick_red.png",
+   "imageBasename": "brick_red.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "brightred",
+   "baseColor": [
+    0.82,
+    0.12,
+    0.09,
+    1.0
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "brown",
+   "baseColor": [
+    0.36,
+    0.22,
+    0.12,
+    1.0
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "cardboard",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "cardboard.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/cardboard.png",
+   "imageBasename": "cardboard.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "cardboard_plain",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "cardboard.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/cardboard.png",
+   "imageBasename": "cardboard.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "chrome",
+   "baseColor": [
+    0.78,
+    0.8,
+    0.82,
+    1.0
+   ],
+   "roughness": 0.18,
+   "metallic": 0.95,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "concrete",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "concrete.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/concrete.png",
+   "imageBasename": "concrete.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "concrete_dark",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "concrete_dark.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/concrete_dark.png",
+   "imageBasename": "concrete_dark.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "corrugated_blue",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "corrugated_blue.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/corrugated_blue.png",
+   "imageBasename": "corrugated_blue.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "corrugated_green",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "corrugated_green.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/corrugated_green.png",
+   "imageBasename": "corrugated_green.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "corrugated_grey",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "corrugated_grey.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/corrugated_grey.png",
+   "imageBasename": "corrugated_grey.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "corrugated_red",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "corrugated_red.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/corrugated_red.png",
+   "imageBasename": "corrugated_red.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "cream",
+   "baseColor": [
+    0.86,
+    0.8,
+    0.68,
+    1.0
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "curb",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "curb.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/curb.png",
+   "imageBasename": "curb.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "darkbrown",
+   "baseColor": [
+    0.16,
+    0.09,
+    0.05,
+    1.0
+   ],
+   "roughness": 0.65,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "darkgrey",
+   "baseColor": [
+    0.15,
+    0.16,
+    0.18,
+    1.0
+   ],
+   "roughness": 0.65,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "direction_main",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "direction_main.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/direction_main.png",
+   "imageBasename": "direction_main.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "direction_market",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "direction_market.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/direction_market.png",
+   "imageBasename": "direction_market.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "direction_north",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "direction_north.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/direction_north.png",
+   "imageBasename": "direction_north.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "direction_shop",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "direction_shop.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/direction_shop.png",
+   "imageBasename": "direction_shop.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "direction_station",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "direction_station.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/direction_station.png",
+   "imageBasename": "direction_station.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "direction_warehouse",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "direction_warehouse.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/direction_warehouse.png",
+   "imageBasename": "direction_warehouse.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "dirt",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "dirt.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/dirt.png",
+   "imageBasename": "dirt.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_blue",
+   "baseColor": [
+    0.22,
+    0.55,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    0.22,
+    0.55,
+    1.0
+   ],
+   "emissionStrength": 4.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_cool",
+   "baseColor": [
+    0.82,
+    0.92,
+    1.0,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    0.82,
+    0.92,
+    1.0
+   ],
+   "emissionStrength": 6.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_green",
+   "baseColor": [
+    0.15,
+    1.0,
+    0.25,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    0.15,
+    1.0,
+    0.25
+   ],
+   "emissionStrength": 5.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_headlight",
+   "baseColor": [
+    1.0,
+    0.95,
+    0.78,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    0.95,
+    0.78
+   ],
+   "emissionStrength": 9.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_lamp",
+   "baseColor": [
+    1.0,
+    0.78,
+    0.46,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    0.78,
+    0.46
+   ],
+   "emissionStrength": 8.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_orange",
+   "baseColor": [
+    1.0,
+    0.45,
+    0.05,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    0.45,
+    0.05
+   ],
+   "emissionStrength": 6.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_red",
+   "baseColor": [
+    1.0,
+    0.1,
+    0.06,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    0.1,
+    0.06
+   ],
+   "emissionStrength": 6.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_screen",
+   "baseColor": [
+    0.18,
+    0.5,
+    0.95,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.0,
+   "emissionColor": [
+    0.18,
+    0.5,
+    0.95
+   ],
+   "emissionStrength": 3.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_taillight",
+   "baseColor": [
+    1.0,
+    0.05,
+    0.03,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    0.05,
+    0.03
+   ],
+   "emissionStrength": 5.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_warm",
+   "baseColor": [
+    1.0,
+    0.8,
+    0.5,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    0.8,
+    0.5
+   ],
+   "emissionStrength": 7.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "emit_white",
+   "baseColor": [
+    1.0,
+    0.98,
+    0.92,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    0.98,
+    0.92
+   ],
+   "emissionStrength": 8.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "fabric_beige",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "fabric_beige.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/fabric_beige.png",
+   "imageBasename": "fabric_beige.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "fabric_grey",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "fabric_grey.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/fabric_grey.png",
+   "imageBasename": "fabric_grey.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "fabric_maroon",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "fabric_maroon.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/fabric_maroon.png",
+   "imageBasename": "fabric_maroon.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "fabric_teal",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "fabric_teal.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/fabric_teal.png",
+   "imageBasename": "fabric_teal.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "fabric_yellow",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "fabric_yellow.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/fabric_yellow.png",
+   "imageBasename": "fabric_yellow.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "flower_pink",
+   "baseColor": [
+    0.88,
+    0.34,
+    0.56,
+    1.0
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "flower_yellow",
+   "baseColor": [
+    0.96,
+    0.78,
+    0.12,
+    1.0
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "glass",
+   "baseColor": [
+    0.5,
+    0.72,
+    0.84,
+    0.28
+   ],
+   "roughness": 0.06,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 0.28,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "glass_blue",
+   "baseColor": [
+    0.22,
+    0.48,
+    0.68,
+    0.4
+   ],
+   "roughness": 0.07,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 0.4,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "glass_dark",
+   "baseColor": [
+    0.05,
+    0.09,
+    0.13,
+    0.55
+   ],
+   "roughness": 0.07,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 0.55,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "gold",
+   "baseColor": [
+    0.86,
+    0.64,
+    0.18,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.85,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "grass",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "grass.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/grass.png",
+   "imageBasename": "grass.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "green",
+   "baseColor": [
+    0.08,
+    0.42,
+    0.2,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "hindi_gold",
+   "baseColor": [
+    1.0,
+    0.78,
+    0.25,
+    1.0
+   ],
+   "roughness": 0.35,
+   "metallic": 0.3,
+   "emissionColor": [
+    1.0,
+    0.78,
+    0.25
+   ],
+   "emissionStrength": 1.2,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "hindi_red",
+   "baseColor": [
+    0.85,
+    0.13,
+    0.08,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    0.85,
+    0.13,
+    0.08
+   ],
+   "emissionStrength": 0.4,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "hindi_white",
+   "baseColor": [
+    0.98,
+    0.95,
+    0.82,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    0.98,
+    0.95,
+    0.82
+   ],
+   "emissionStrength": 0.8,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "leaf",
+   "baseColor": [
+    0.12,
+    0.36,
+    0.12,
+    1.0
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "leaf_dark",
+   "baseColor": [
+    0.07,
+    0.24,
+    0.1,
+    1.0
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "leaf_light",
+   "baseColor": [
+    0.25,
+    0.48,
+    0.16,
+    1.0
+   ],
+   "roughness": 0.85,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "lightblue",
+   "baseColor": [
+    0.55,
+    0.76,
+    0.88,
+    1.0
+   ],
+   "roughness": 0.4,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "lightgreen",
+   "baseColor": [
+    0.42,
+    0.66,
+    0.34,
+    1.0
+   ],
+   "roughness": 0.7,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "lightgrey",
+   "baseColor": [
+    0.68,
+    0.68,
+    0.66,
+    1.0
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "maroon",
+   "baseColor": [
+    0.32,
+    0.06,
+    0.08,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "metal_dark",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.7,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "metal_dark.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/metal_dark.png",
+   "imageBasename": "metal_dark.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "metal_steel",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.35,
+   "metallic": 0.8,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "metal_steel.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/metal_steel.png",
+   "imageBasename": "metal_steel.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "navy",
+   "baseColor": [
+    0.04,
+    0.09,
+    0.28,
+    1.0
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "orange",
+   "baseColor": [
+    0.9,
+    0.37,
+    0.07,
+    1.0
+   ],
+   "roughness": 0.5,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "paint_green",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "paint_green.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/paint_green.png",
+   "imageBasename": "paint_green.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "paint_orange",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "paint_orange.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/paint_orange.png",
+   "imageBasename": "paint_orange.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "paint_red",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "paint_red.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/paint_red.png",
+   "imageBasename": "paint_red.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "pink",
+   "baseColor": [
+    0.86,
+    0.42,
+    0.58,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_blue",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_blue.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_blue.png",
+   "imageBasename": "plaster_blue.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_cream",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_cream.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_cream.png",
+   "imageBasename": "plaster_cream.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_grey",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_grey.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_grey.png",
+   "imageBasename": "plaster_grey.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_lavender",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_lavender.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_lavender.png",
+   "imageBasename": "plaster_lavender.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_lemon",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_lemon.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_lemon.png",
+   "imageBasename": "plaster_lemon.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_mint",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_mint.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_mint.png",
+   "imageBasename": "plaster_mint.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_ochre",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_ochre.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_ochre.png",
+   "imageBasename": "plaster_ochre.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_peach",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_peach.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_peach.png",
+   "imageBasename": "plaster_peach.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_pink",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_pink.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_pink.png",
+   "imageBasename": "plaster_pink.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_red",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_red.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_red.png",
+   "imageBasename": "plaster_red.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_sand",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_sand.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_sand.png",
+   "imageBasename": "plaster_sand.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_sky",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_sky.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_sky.png",
+   "imageBasename": "plaster_sky.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_terracotta",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_terracotta.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_terracotta.png",
+   "imageBasename": "plaster_terracotta.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_white",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_white.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_white.png",
+   "imageBasename": "plaster_white.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "plaster_yellow",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "plaster_yellow.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/plaster_yellow.png",
+   "imageBasename": "plaster_yellow.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "poster_5g",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "poster_5g.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/poster_5g.png",
+   "imageBasename": "poster_5g.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "poster_accessories",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "poster_accessories.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/poster_accessories.png",
+   "imageBasename": "poster_accessories.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "poster_emi",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "poster_emi.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/poster_emi.png",
+   "imageBasename": "poster_emi.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "poster_exchange",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "poster_exchange.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/poster_exchange.png",
+   "imageBasename": "poster_exchange.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "poster_repair",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "poster_repair.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/poster_repair.png",
+   "imageBasename": "poster_repair.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "purple",
+   "baseColor": [
+    0.28,
+    0.1,
+    0.42,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "red",
+   "baseColor": [
+    0.62,
+    0.07,
+    0.06,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "road_black",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "road_black.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/road_black.png",
+   "imageBasename": "road_black.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "road_white",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "road_white.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/road_white.png",
+   "imageBasename": "road_white.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "road_yellow",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "road_yellow.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/road_yellow.png",
+   "imageBasename": "road_yellow.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "roof_concrete",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "roof_concrete.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/roof_concrete.png",
+   "imageBasename": "roof_concrete.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "roof_terracotta",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "roof_terracotta.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/roof_terracotta.png",
+   "imageBasename": "roof_terracotta.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "rubber",
+   "baseColor": [
+    0.025,
+    0.025,
+    0.028,
+    1.0
+   ],
+   "roughness": 0.9,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "saffron",
+   "baseColor": [
+    0.95,
+    0.48,
+    0.1,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "shutter",
+   "baseColor": [
+    0.32,
+    0.35,
+    0.38,
+    1.0
+   ],
+   "roughness": 0.5,
+   "metallic": 0.6,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sidewalk",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sidewalk.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sidewalk.png",
+   "imageBasename": "sidewalk.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_accessories_header",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_accessories_header.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_accessories_header.png",
+   "imageBasename": "sign_accessories_header.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_autostand",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_autostand.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_autostand.png",
+   "imageBasename": "sign_autostand.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_balaji",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_balaji.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_balaji.png",
+   "imageBasename": "sign_balaji.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_billing",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_billing.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_billing.png",
+   "imageBasename": "sign_billing.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_busstand",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_busstand.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_busstand.png",
+   "imageBasename": "sign_busstand.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_display_header",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_display_header.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_display_header.png",
+   "imageBasename": "sign_display_header.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_ganpati",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_ganpati.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_ganpati.png",
+   "imageBasename": "sign_ganpati.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_gokul",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_gokul.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_gokul.png",
+   "imageBasename": "sign_gokul.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_hero_roof",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_hero_roof.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_hero_roof.png",
+   "imageBasename": "sign_hero_roof.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_hero_shop",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_hero_shop.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_hero_shop.png",
+   "imageBasename": "sign_hero_shop.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_hoarding_chai",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_hoarding_chai.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_hoarding_chai.png",
+   "imageBasename": "sign_hoarding_chai.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_hoarding_jio",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_hoarding_jio.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_hoarding_jio.png",
+   "imageBasename": "sign_hoarding_jio.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_hoarding_offer",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_hoarding_offer.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_hoarding_offer.png",
+   "imageBasename": "sign_hoarding_offer.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_hospital",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_hospital.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_hospital.png",
+   "imageBasename": "sign_hospital.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_house",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_house.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_house.png",
+   "imageBasename": "sign_house.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_krishna",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_krishna.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_krishna.png",
+   "imageBasename": "sign_krishna.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_mall",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_mall.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_mall.png",
+   "imageBasename": "sign_mall.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_mall_hoarding",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_mall_hoarding.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_mall_hoarding.png",
+   "imageBasename": "sign_mall_hoarding.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_mandi",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_mandi.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_mandi.png",
+   "imageBasename": "sign_mandi.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_park",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_park.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_park.png",
+   "imageBasename": "sign_park.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_sai",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_sai.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_sai.png",
+   "imageBasename": "sign_sai.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_school",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_school.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_school.png",
+   "imageBasename": "sign_school.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shanti",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shanti.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shanti.png",
+   "imageBasename": "sign_shanti.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_autospares",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_autospares.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_autospares.png",
+   "imageBasename": "sign_shop_autospares.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_chai",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_chai.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_chai.png",
+   "imageBasename": "sign_shop_chai.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_cyber",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_cyber.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_cyber.png",
+   "imageBasename": "sign_shop_cyber.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_dhaba",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_dhaba.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_dhaba.png",
+   "imageBasename": "sign_shop_dhaba.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_furniture",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_furniture.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_furniture.png",
+   "imageBasename": "sign_shop_furniture.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_general",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_general.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_general.png",
+   "imageBasename": "sign_shop_general.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_kirana",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_kirana.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_kirana.png",
+   "imageBasename": "sign_shop_kirana.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_medical",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_medical.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_medical.png",
+   "imageBasename": "sign_shop_medical.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_repair",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_repair.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_repair.png",
+   "imageBasename": "sign_shop_repair.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_salon",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_salon.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_salon.png",
+   "imageBasename": "sign_shop_salon.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_saree",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_saree.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_saree.png",
+   "imageBasename": "sign_shop_saree.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_sweets",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_sweets.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_sweets.png",
+   "imageBasename": "sign_shop_sweets.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_shop_sweets2",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_shop_sweets2.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_shop_sweets2.png",
+   "imageBasename": "sign_shop_sweets2.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_stockroom",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_stockroom.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_stockroom.png",
+   "imageBasename": "sign_stockroom.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "sign_warehouse",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "sign_warehouse.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/sign_warehouse.png",
+   "imageBasename": "sign_warehouse.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "skin",
+   "baseColor": [
+    0.52,
+    0.34,
+    0.22,
+    1.0
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "skyblue",
+   "baseColor": [
+    0.28,
+    0.56,
+    0.78,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "soil",
+   "baseColor": [
+    0.22,
+    0.13,
+    0.07,
+    1.0
+   ],
+   "roughness": 0.95,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "solar",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.4,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "solar.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/solar.png",
+   "imageBasename": "solar.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "steel",
+   "baseColor": [
+    0.52,
+    0.56,
+    0.6,
+    1.0
+   ],
+   "roughness": 0.38,
+   "metallic": 0.8,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "stone_cladding",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "stone_cladding.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/stone_cladding.png",
+   "imageBasename": "stone_cladding.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "teal",
+   "baseColor": [
+    0.06,
+    0.44,
+    0.46,
+    1.0
+   ],
+   "roughness": 0.6,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "terracotta",
+   "baseColor": [
+    0.66,
+    0.3,
+    0.18,
+    1.0
+   ],
+   "roughness": 0.75,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "tile_bath_blue",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "tile_bath_blue.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/tile_bath_blue.png",
+   "imageBasename": "tile_bath_blue.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "tile_house_ivory",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.45,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "tile_house_ivory.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/tile_house_ivory.png",
+   "imageBasename": "tile_house_ivory.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "tile_kitchen",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "tile_kitchen.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/tile_kitchen.png",
+   "imageBasename": "tile_kitchen.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "tile_shop_cream",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.35,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "tile_shop_cream.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/tile_shop_cream.png",
+   "imageBasename": "tile_shop_cream.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "tile_shop_grey",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.3,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "tile_shop_grey.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/tile_shop_grey.png",
+   "imageBasename": "tile_shop_grey.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "tile_terrace",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.8,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "tile_terrace.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/tile_terrace.png",
+   "imageBasename": "tile_terrace.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "water",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.15,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "water.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/water.png",
+   "imageBasename": "water.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "water_plain",
+   "baseColor": [
+    0.1,
+    0.38,
+    0.52,
+    0.75
+   ],
+   "roughness": 0.12,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 0.75,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "white",
+   "baseColor": [
+    0.88,
+    0.88,
+    0.85,
+    1.0
+   ],
+   "roughness": 0.65,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "wood",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "wood.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/wood.png",
+   "imageBasename": "wood.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "wood_dark",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "wood_dark.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/wood_dark.png",
+   "imageBasename": "wood_dark.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "wood_light",
+   "baseColor": [
+    0.8,
+    0.8,
+    0.8,
+    1.0
+   ],
+   "roughness": 0.82,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": "wood_light.png",
+   "sourcePath": "C:/Users/satya/Videos/unity games/Phone Shop simulator 3D/Blender/exports/../textures/wood_light.png",
+   "imageBasename": "wood_light.png",
+   "usesImageAlpha": false,
+   "billboard": false
+  },
+  {
+   "name": "yellow",
+   "baseColor": [
+    0.93,
+    0.72,
+    0.12,
+    1.0
+   ],
+   "roughness": 0.55,
+   "metallic": 0.0,
+   "emissionColor": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "emissionStrength": 0.0,
+   "alpha": 1.0,
+   "image": null,
+   "sourcePath": null,
+   "imageBasename": null,
+   "usesImageAlpha": false,
+   "billboard": false
+  }
+ ],
+ "missingImages": []
+}
