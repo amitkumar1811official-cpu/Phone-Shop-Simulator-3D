@@ -1,0 +1,48 @@
+PASS p7_scene_refs | pc=True camRig=True area=True hud=True map=True ui=True shop=True cam=True canvas=True mapRefs=True hudButton=True built=True texture=True mapSystem=True
+PASS p7_town_data | places=20 roads=14 uniqueIds=20 categories=1,1,1,1,1 bad=none
+PASS p7_nearest_landmark_mapping | ok=20/20 bad=none
+PASS p7_coordinate_mapping | spawnUnity(-41,-3.6)->norm(0.6266,0.5177) want(0.6266,0.5177) blender=(41,3.6) cornerNW=1,1 cornerSE=0,0
+PASS p7_map_texture_and_area | tex=1214x764 mip=1 wrap=Clamp filter=Bilinear mapTexSame=True areaImg=True areaSize=1194.9x752.0 mask=True
+PASS p7_initially_closed | isOpen=False modal=False opens=0 panelActive=False
+PASS p7_hud_map_button | anchor=True pos=(20, -22) size=(172, 62) sibling=7 fade=12 label="MAP" click=True
+PASS p7_hud_button_no_overlap | desktop[button=-811..-639,540..602 canvas=1663x1247 inside=True hits=none] touchOn=True touch[button=-811..-639,540..602 canvas=1663x1247 inside=True hits=none]
+PASS p7_m_key_opens_map | isOpen=True modal=True opens=1 (before 0) panelActive=True
+PASS p7_map_panel_sibling_below_fade | panelSibling=8 fadeSibling=12
+PASS p7_window_fits_canvas | canvas=1663x1247 window=1619x903 boundsX=-809..809 boundsY=-452..452 scale=0.999 inside=True
+PASS p7_place_chips | ok=20/20 chips=20 bad=none
+PASS p7_road_labels | ok=14/14 labels=14 bad=none
+PASS p7_labels_inside_map | boxes=34/34 map=1195x752 outside=0 
+PASS p7_labels_no_overlap | pad=4px placePlace=0 placeRoad=0 roadRoad=0 pairs=none
+INFO tight label pairs (<12px): balaji|road:MARKET ROAD#8=9.9px
+PASS p7_legend_compass_tips | compass=True legendRows=6 legendOk=True rowsBad=none footer="M  —  open / close map     •     ESC  —  close     •     White disc + orange arrow = you (live)" tipLen=166 zone="ZONE  •  Bazaar"
+PASS p7_marker_at_spawn | want=phone_shop got=phone_shop title="Phone Shop" pos=(-41.00,0.10,-3.60) norm=(0.627,0.518) dAnchor=0.00px dVisual=0.01px inside=True yaw=180 arrowRotZ=0.0 wantRotZ=0.0 dRot=0.00 zoneText="ZONE  •  Bazaar" areaTitle="Bazaar"
+SHOT p7_01_map_spawn.png meanLum=57.3 nonBlack=100% worldPx=62% colors=416 bytes=974207 via=SubmitRenderRequest
+PASS p7_live_home | want=my_home got=my_home title="My Home" pos=(57.90,0.27,-38.10) norm=(0.321,0.687) dAnchor=0.00px dVisual=0.00px inside=True yaw=90 arrowRotZ=90.0 wantRotZ=90.0 dRot=0.00
+SHOT p7_02_map_home.png meanLum=63.1 nonBlack=100% worldPx=100% colors=409 bytes=1048443 via=SubmitRenderRequest
+PASS p7_live_warehouse | want=warehouse got=warehouse title="Warehouse" pos=(115.50,0.28,12.30) norm=(0.143,0.440) dAnchor=0.00px dVisual=0.01px inside=True yaw=0 arrowRotZ=180.0 wantRotZ=180.0 dRot=0.00
+SHOT p7_03_map_warehouse.png meanLum=61.0 nonBlack=100% worldPx=87% colors=421 bytes=1024444 via=SubmitRenderRequest
+PASS p7_live_bus_stand | want=bus_stand got=bus_stand title="Bus Stand" pos=(-98.00,0.27,17.50) norm=(0.803,0.414) dAnchor=0.00px dVisual=0.00px inside=True yaw=270 arrowRotZ=270.0 wantRotZ=270.0 dRot=0.00
+PASS p7_live_park | want=park got=park title="Park" pos=(53.00,0.27,74.00) norm=(0.336,0.137) dAnchor=0.00px dVisual=0.01px inside=True yaw=45 arrowRotZ=135.0 wantRotZ=135.0 dRot=0.00
+PASS p7_live_hospital | want=hospital got=hospital title="Hospital" pos=(-124.00,0.28,-76.00) norm=(0.883,0.873) dAnchor=0.00px dVisual=0.01px inside=True yaw=180 arrowRotZ=0.0 wantRotZ=0.0 dRot=0.00
+PASS p7_map_blocks_walking | isOpen=True movedXZ=0.000m (y-drop 0.17m) speed=0.000 pos=(-41.00,0.10,-2.00)
+PASS p7_esc_closes_map | isOpen=False modal=False panelActive=False opens=1
+PASS p7_walking_resumes_when_closed | movedXZ=1.88m from=(-41.00,0.10,-2.17) to=(-41.00,0.10,-4.04)
+PASS p7_hud_button_opens_map | isOpen=True modal=True opens=2 (before 1) doubleGuard=True
+PASS p7_x_button_closes_map | isOpen=False modal=False panelActive=False
+PASS p7_m_key_toggles_map | firstOpen=True secondClosed=True opens=3 (before 2)
+PASS p7_door_prompt_baseline | hasPrompt=True prompt="Enter Phone Shop" title=Bazaar pos=(-41.00,0.24,-8.00)
+PASS p7_map_blocks_e_interact | mapOpen=True title=Bazaar tp=0 (was 0) pos=(-41.00,0.24,-8.00)
+PASS p7_map_blocks_touch_interact | touchReady=True alpha=1.00 label=ENTER title=Bazaar tp=0 (was 0)
+PASS p7_esc_closes_after_door_test | isOpen=False modal=False
+PASS p7_computer_prompt_baseline | zone=shop_computer prompt="Open Shop Computer" title=Phone Shop
+PASS p7_map_blocks_shop_computer | mapOpen=True eBlocked=True directBlocked=True uiOpen=False uiOpens=0
+PASS p7_shop_opens_after_map_closed | mapClosed=True uiOpen=True uiModal=True uiOpens=1 (before 0)
+PASS p7_map_blocked_while_shop_open | uiOpen=True mapOpen=False mapOpens=5 (before 5)
+PASS p7_modal_sibling_order | map=8 shop=10 fade=12
+PASS p7_shop_closed_cleanup | uiOpen=False mapOpen=False
+PASS p7_clean_hud_state_before_shots | mapOpen=False uiOpen=False touch=False
+SHOT p7_04_hud_map_button.png meanLum=73.6 nonBlack=100% worldPx=64% colors=258 bytes=867905 via=SubmitRenderRequest
+SHOT p7_05_touch_hud.png meanLum=98.3 nonBlack=100% worldPx=75% colors=299 bytes=940692 via=SubmitRenderRequest
+PASS p7_screenshots_render_map_and_hud | shots=5 minNonBg=62% minColors=258
+PHASE7_TEST_SUMMARY pass=40 fail=0 shots=5
+DONE

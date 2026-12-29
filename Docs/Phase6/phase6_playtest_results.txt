@@ -1,0 +1,31 @@
+PASS p6_scene_refs | pc=True camRig=True hud=True shop=True ui=True dm=True vanPrefab=True points=True worker=True rigReady=True
+PASS p6_van_prefab | renderers=61 size=(2.67,2.53,5.40) prefabWheels=0 (auto-collected at runtime)
+PASS p6_orders_tab_active | page=True active=True
+PASS p6_orders_rows | rows=17/17
+PASS p6_orders_qty_default | qty=5
+PASS p6_orders_qty_step | qty=10
+PASS p6_orders_price | price="10 x ₹9,800 + ₹500 fee  =  ₹98,500"
+SHOT p6_01_orders_tab.png meanLum=38.8 nonBlack=100% worldPx=26% colors=189 bytes=387562 via=SubmitRenderRequest
+PASS p6_order_button_enabled | interactable=True
+PASS p6_order_placed | cash=51500 (before 150000) active=True queued=0 msg="Order placed: Nova 5G x10 for ₹98,500 — van dispatched to the warehouse"
+PASS p6_van_spawned | t=0.0s
+PASS p6_van_arrived | t=3.8s status=Unloading vanPos=(117.50,0.00,6.60)
+PASS p6_van_wheels | wheels=4 radius=0.34 nodes=wheel_front_ply,wheel_front_ply2,wheel_front_ply4,wheel_front_ply5
+SHOT p6_02_van_arrived.png meanLum=106.7 nonBlack=100% worldPx=64% colors=347 bytes=1100388 via=SubmitRenderRequest
+PASS p6_order2_queued | placed=True queued=1 err=
+PASS p6_worker_at_van | workerMoved=7.19 workerPos=(116.54,0.00,5.23)
+SHOT p6_03_carrying_box.png meanLum=103.5 nonBlack=100% worldPx=67% colors=358 bytes=1103705 via=SubmitRenderRequest
+PASS p6_boxes_unloaded | boxes=1 t=2.1s
+PASS p6_delivery1_done | delivered=1 novaStock=22 (before 12) t=0.6s
+PASS p6_delivery2_done | delivered=2 accStock=40 (before 35) t=16.2s
+PASS p6_van_left_worker_home | van=False workerDist=0.00 boxes=3
+PASS p6_boxes_inside_warehouse | boxes=3 firstBox=(115.08,0.49,17.40)
+SHOT p6_04_boxes_warehouse.png meanLum=113.5 nonBlack=100% worldPx=83% colors=243 bytes=1092578 via=SubmitRenderRequest
+PASS p6_order_button_disabled_when_broke | interactable=False label=set
+PASS p6_no_cash_rejected | err=True msg="Not enough cash: need ₹89,500 for Kiran 12 Pro x5 (incl. ₹500 delivery)" queued=0
+PASS p6_order3_placed | msg="Order placed: Bharat S1 x5 for ₹24,000 — van dispatched to the warehouse"
+PASS p6_pending_saved | pending=1 active=ORD-00003
+PASS p6_delivery3_done | delivered=3 bharatStock=21 (before 16)
+PASS p6_screenshots_render_world_and_ui | shots=4 minNonBg=26% minColors=189
+PHASE6_TEST_SUMMARY pass=25 fail=0 shots=4
+DONE

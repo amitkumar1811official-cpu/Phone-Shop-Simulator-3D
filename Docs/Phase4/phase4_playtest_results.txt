@@ -1,0 +1,81 @@
+PASS p4_scene_refs | pc=True camRig=True areaMgr=True hud=True shopMgr=True shopUi=True director=True bargain=True toast=True camera=True canvas=True
+PASS p4_staff_catalog | count=2 cashier=Priya Nair/Cashier/350/NPC_08 helper=Ramesh Yadav/Stock Helper/250/NPC_13 threshold=3 qty=10
+PASS p4_customer_roster | count=15 uniqueIds=15 models=15 accessoryOnly=2 modelsPresent=15/15 packCovered=True bad=none
+PASS p4_calc_ask_rules | m3.9=(0,0) m-10=(0,0) m4tiny=(1,0) m80=(30,16) m60full=(30,30) minClamp=(2,2)  fuzzBad=0/1500
+PASS p4_build_request_300 | samples=300 null=0 bad=0 accessoryOnlyBad=0 withAccessory=128 multiLine=88 maxAsk=30% 
+PASS p4_request_edges_recalc_clone | emptyNulls=15/15 accFallback=True phoneFallback=True accOnly=True pin=True recalc=True profit=870 clone=True items="Nova 5G + Volt 33W Charger x2" short="Nova 5G + Volt 33…"
+PASS p4_offer_rules | atMin=Accept/5 mid=Accept/8 aboveAsk=Accept/12 clamp30=Accept/12 counter1=Counter/5/ask5 afterCounterLow=Walkout/0 tooLow=Walkout/0 counter2=Counter/5 acceptCountered=Accept/5 noCounterWhenEqual=Walkout zeroMin=Accept/0 zeroMinMid=Accept/4  buReq=13/7
+PASS p4_reply_flavour | bad=none
+PASS p4_checkout_items_cart_preserved | bill=INV-00001 sub=7999 disc=560 grand=7439 gst=1135 profit=1839 pay=UPI err="" cartCover=2 stock vayu 14->13 cash=157439
+PASS p4_checkout_items_rejections | insufficient="Not enough stock for Kiran 12 Pro (in stock: 6)" cash=157439 stock=6 bills=1 cartCover=2
+PASS p4_customer_name_cleaning | blank="Walk-in Customer" longLen=28 cartCover=2
+PASS p4_staff_hire_fire_state | start=True hire1=True () hired1=True dup=True (Priya Nair is already employed) hire2=True total=350 unknownRejected=True fire=True
+PASS p4_new_day_salaries | day1 cash 150000->148600 sal=1200 day=4 nd1=True nd2=True nd3=True cash=146400
+PASS p4_customer_stats_state | served=3 staffSales=2 staffRev=2000 walkouts=1
+PASS p4_json_roundtrip_v2 | toSaveVersion=3 jsonBytes=2428 employees=cashier_priya,helper_ramesh day=2 salPaid=600 staffSales=2 legacyOk=True
+PASS p4_savesystem_persists_phase4 | saved=True disk=v3 emp=2 staffSales=2 salPaid=600 path=C:/Users/satya/AppData/LocalLow/DefaultCompany/Phone Shop Simulator\phone_shop_save.json liveFresh=True err=""
+PASS p4_install_customer_system_and_serve_zone | system=True zones=13 serveRegistered=True shopComputer=True serveId=serve_customer/serve_customer/p20/r1.15/layer2/activeFalse @(-50.90,1.00,-16.00) computerPriority=12
+PASS p4_npc_models_17_rigged_urp | ok=17/17 noExtra=True bad=none
+PASS p4_spawn_scripted_customer | phase=Entering ask/min=8/3 agents=1 spawned=1 pos=(-47.14,0.18,-8.41) | model=NPC_02 wrapper=True smr=True rends=[SkinnedMeshRenderer:NPC_02] height=1.92 feetY=-0.08 bones=19 rigReady=True mat=True tex=True matMatch=True fallback=False boundsOk=True
+PASS p4_customer_walks_through_door_rig_animates | phase=Entering pos=(-41.00,0.20,-12.07) traveled=9.4 walkBlend=1.00 bones=19 armDrop=0.49m legSwingSum=173.9deg maxFrame=9.15deg
+SHOT p4_01_customer_entering.png meanLum=125.0 nonBlack=100% worldPx=94% colors=295 bytes=1074435 via=SubmitRenderRequest
+SHOT p4_02_customer_browsing.png meanLum=119.8 nonBlack=100% worldPx=97% colors=198 bytes=1000745 via=SubmitRenderRequest
+PASS p4_customer_browses_display_and_animated | spot=1 (Front glass counter) pos=(-37.35,0.20,-15.80) viewport=(0.50,0.50,6.80) phase=Browsing walkBlend=0.00 browseLeft=5.63
+PASS p4_customer_queues_at_counter | phase=Waiting atSlot=True q=0 pos=(-50.90,0.20,-16.00) yaw=270.0 front=True browseCount=1 rounds=1 patience=33.6 walkBlend=0.00
+PASS p4_serve_zone_prompt_coexists_with_computer | serveActive=True prompt="Serve Rohan  •  8% off" atComputer=True atServe=True hudPrompt="Serve Rohan  •  8% off" hudHint="E  —  Serve Rohan  •  8% off"
+PASS p4_touch_serve_prompt | alpha=0.93 prompt="Serve Rohan  •  8% off" prefWidth=283/302 button="SERVE" hint="Left stick: walk   •   Drag screen: look   •   ENTER / EXIT: door"
+SHOT p4_03_counter_serve_prompt.png meanLum=115.9 nonBlack=100% worldPx=92% colors=267 bytes=1024811 via=SubmitRenderRequest
+PASS p4_mobile_serve_button_opens_bargain | open=True modal=True opens=1 active=rohan phase=Bargaining offer=8 serveActive=False
+PASS p4_x_close_keeps_customer_waiting | open=False cancelled=1 phase=Waiting serveActive=True prompt="Serve Rohan  •  8% off"
+PASS p4_e_key_opens_bargain_panel | open=True modal=True opens=2 phase=Bargaining offer=8 name="Rohan Verma" items="1 x Nova 5G   —   ₹12,999" ask="8% off  (₹1,040)" grand=₹11,959 profit="Estimated profit: ₹2,159" stock="Stock after sale:  Nova 5G 12 → 11" fit=True [canvas=1663x1247 window=1520x880 inside=True scale=1.000] siblings toast/shop/bargain/fade=7/8/9/10
+PASS p4_bargain_modal_blocks_e_and_walking | eOpens=2/2 moved=0.000 m pos=(-50.20,0.26,-15.60)
+PASS p4_bargain_pauses_patience | patience 32.06->32.06 waitTime 1.94->1.94 phase=Bargaining
+SHOT p4_04_bargain_panel.png meanLum=52.2 nonBlack=100% worldPx=94% colors=244 bytes=499325 via=SubmitRenderRequest
+PASS p4_offer_stepper_clamps_and_preview | steps=8/8 offerNow=1% label="OFFER  1% OFF" grand=₹12,869
+PASS p4_bargain_counter_once_at_final_price | result=Counter offer=3 ask=3 counters=1 uiCounters=1 reply="That's a bit low. Make it 3% and it's yours." result="That's a bit low. Make it 3% and it's yours." grand=₹12,609
+SHOT p4_05_bargain_counter.png meanLum=51.7 nonBlack=100% worldPx=94% colors=253 bytes=496383 via=SubmitRenderRequest
+PASS p4_offer_accept_bills_and_updates_shop | bill=INV-00001 d3% sub=12999 disc=390 grand=12609 gst=1923 profit=2809 cash 150000->162609 nova 12->11 bills=1 uiOk=True toast="Sale closed  •  INV-00001  •  ₹12,609  •  profit ₹2,809" servePhase=Paying
+SHOT p4_06_bargain_result.png meanLum=49.2 nonBlack=100% worldPx=94% colors=217 bytes=495721 via=SubmitRenderRequest
+PASS p4_result_auto_closes_after_hold | elapsed=3.20s hold=3.2s defaultHold=1.8s open=False modal=False cancelled=1 active=False
+INFO sale toast expired during result hold (rem=0.00s) - re-showing for the visible toast screenshot
+SHOT p4_07_sale_closed_toast.png meanLum=112.5 nonBlack=100% worldPx=92% colors=248 bytes=1027673 via=SubmitRenderRequest
+PASS p4_customer_leaves_after_paying | agents=0 spawned=1 servedP=1 toastRemaining=3.20 toastShownAfterClose=True saved(customers=1, bills=1, cash=162609)
+PASS p4_meera_accessory_request_model | ask/min=22/10 sub=1099 profitAtAsk=237 items="Volt 10000mAh Power Bank" target=1 | model=NPC_06 wrapper=True smr=True rends=[SkinnedMeshRenderer:NPC_06] height=1.78 feetY=-0.06 bones=19 rigReady=True mat=True tex=True matMatch=True fallback=False boundsOk=True
+PASS p4_meera_serve_prompt | phase=Waiting atSlot=True q=0 pos=(-50.90,0.20,-16.00) browse=1/spot6 serveActive=True prompt="Serve Meera  •  22% off" amPrompt="Serve Meera  •  22% off" hudPrompt="Serve Meera  •  22% off" hudHint="E  —  Serve Meera  •  22% off"
+PASS p4_meera_e_opens_bargain_22 | open=True active=meera phase=Bargaining offer=22 items="1 x Volt 10000mAh Power Bank   —   ₹1,099" ask="22% off  (₹242)" disc="-₹242" gst="₹131  (18% incl.)" grand=₹857 profit="Estimated profit: ₹237" stock="Stock after sale:  Volt 10000mAh Power Bank 22 → 21"
+SHOT p4_08_meera_bargain.png meanLum=52.5 nonBlack=100% worldPx=94% colors=248 bytes=503938 via=SubmitRenderRequest
+PASS p4_meera_esc_talk_later_x_keep_waiting | esc=True talkLater=True x=True reOpen=True/True patTick=True patience 35.76->35.26 waitTime 0.24->0.74 cancelled=4 phase=Waiting open=False
+PASS p4_meera_accept_ask_bills_857 | reOpen=True bill=INV-00002 d22% sub=1099 disc=242 grand=857 gst=131 profit=237 pay=UPI billOk=True stateOk=True cash=163466 pb=21 uiOk=True toastOk=True toast="Sale closed  •  INV-00002  •  ₹857  •  profit ₹237"
+PASS p4_meera_result_auto_close | elapsed=1.80s open=False modal=False cancelled=4/4 lastResult=Accept lastBill=INV-00002 phase=Leaving
+PASS p4_meera_pays_and_leaves | agents=0 spawned=2 servedP=2 walkedOut=0 bills=2 serveActive=False
+PASS p4_bunty_tough_request_model | ask/min=13/7 sub=22499 profitAtAsk=1774 pay=Cash | model=NPC_11 wrapper=True smr=True rends=[SkinnedMeshRenderer:NPC_11] height=1.91 feetY=-0.09 bones=19 rigReady=True mat=True tex=True matMatch=True fallback=False boundsOk=True
+PASS p4_bunty_lowball_walkout | open=True preview=True ui=True result="NO DEAL  •  Bunty Chauhan is leaving the shop" reply="That's a joke. I'll buy it somewhere else." dir=True state=True walkedOut=1/refused=1/tired=0 toast=True toast="Bunty walked out  •  no sale" phase=Leaving cash=163466 stock=6
+SHOT p4_09_bunty_walkout.png meanLum=49.6 nonBlack=100% worldPx=94% colors=230 bytes=494113 via=SubmitRenderRequest
+PASS p4_bunty_result_auto_close | elapsed=3.20s hold=3.2s open=False resultActive=False phase=Leaving
+PASS p4_vikram_request_model | ask/min=17/8 sub=6499 profitAtAsk=694 items="Bharat S1" spawned=4/4 | model=NPC_04 wrapper=True smr=True rends=[SkinnedMeshRenderer:NPC_04] height=1.93 feetY=-0.09 bones=19 rigReady=True mat=True tex=True matMatch=True fallback=False boundsOk=True
+PASS p4_vikram_refuse_walkout_no_sale | front=True open=True ui=True result="NO DEAL  •  Vikram Singh is leaving the shop" reply="Hmph. Fine, I'll think about it." dir=True phase=Leaving q=-1 atSlot=False toast=True "Vikram walked out  •  no sale" toastCnt=4/4 walkedOut=2/refused=2/tired=0 cash=163466 bills=2
+SHOT p4_10_vikram_refused_walkout.png meanLum=49.6 nonBlack=100% worldPx=94% colors=228 bytes=496093 via=SubmitRenderRequest
+PASS p4_vikram_result_auto_close | elapsed=1.80s open=False modal=False resultActive=False cancelled=4/4 lastResult=Walkout phase=Leaving
+PASS p4_arjun_impatient_request_model | ask/min=11/5 sub=11999 profitAtAsk=1779 patience=20 spawned=5 | model=NPC_09 wrapper=True smr=True rends=[SkinnedMeshRenderer:NPC_09] height=1.92 feetY=-0.09 bones=19 rigReady=True mat=True tex=True matMatch=True fallback=False boundsOk=True
+PASS p4_arjun_tired_walkout | wait=2.50s patienceAtFront=20.0 dir=True phase=Leaving tired=1/1 walkedOut=3/refused=2 walkState=3/3 reply="Bahut der ho gayi! I can't wait any longer." toast=True toastRem=2.60 "Arjun walked out  •  no sale"
+SHOT p4_11_arjun_tired_walkout.png meanLum=115.4 nonBlack=100% worldPx=93% colors=245 bytes=1031070 via=SubmitRenderRequest
+PASS p4_session_customer_totals | spawned=5/5 servedP=2/2 servedS=0/0 walkedOut=3/3 tired=1/1 refused=2/2 browseRounds=5 agents=0 bills=2/2 served=2 walkState=3 rev=13466 profit=3046 cash=163466 arLeft=True
+PASS p4_staff_tab_initial_state | uiOpen=True tab=Staff staffPage=True count="0 / 2 hired" salary="Salaries  ₹0 / day" helperInfo="Hire Ramesh Yadav to auto-restock products with 3 pcs or less (+10 pcs) every New Day." stats="Customers served: 2   •   Walked out: 3 / Sales closed by staff: 0   •   Revenue: ₹0 / Salaries paid so far: ₹0 / Daily expense: rent ₹800 + salaries ₹0 = ₹800 / Cash in hand: ₹1,63,466" hireBtn=True
+PASS p4_hire_cashier_priya_npc08 | msg="Hired Priya Nair as Cashier  •  ₹350 / day  •  salaries now ₹350 / day" count="1 / 2 hired" salary="Salaries  ₹350 / day" label="FIRE  •  Priya" status="On duty  •  Cashier" cashier=Staff_NPC_08_Cashier@(-54.10,0.20,-14.50) yaw=90.0 disk=True | model=NPC_08 wrapper=True smr=True rends=[SkinnedMeshRenderer:NPC_08] height=1.80 feetY=-0.07 bones=19 rigReady=True mat=True tex=True matMatch=True fallback=False boundsOk=True
+PASS p4_hire_helper_ramesh_npc13 | msg="Hired Ramesh Yadav as Stock Helper  •  ₹250 / day  •  salaries now ₹600 / day" count="2 / 2 hired" salary="Salaries  ₹600 / day" label="FIRE  •  Ramesh" status="On duty  •  Stock Helper" helper=Staff_NPC_13_StockHelper@(-45.90,0.20,-23.05) yaw=0.0 disk=True | model=NPC_13 wrapper=True smr=True rends=[SkinnedMeshRenderer:NPC_13] height=1.91 feetY=-0.09 bones=19 rigReady=True mat=True tex=True matMatch=True fallback=False boundsOk=True
+SHOT p4_12_staff_tab_hired.png meanLum=50.2 nonBlack=100% worldPx=95% colors=256 bytes=494579 via=SubmitRenderRequest
+PASS p4_cashier_auto_bills_waiting_customer | closed=True ro2Front=True wait=2.99s bill=INV-00003 d8% sub=12999 disc=1040 grand=11959 gst=1824 profit=2159 pay=UPI billOk=True stateOk=True cash=175425 nova=10 rev=25425 profit=5205 staffSales=1/11959 uiOk=True reply="Priya: Thank you! 8% off is very fair." gesture=True toastOk=True "Priya billed Rohan  •  ₹11,959  •  INV-00003" disk=True phase=Paying
+SHOT p4_13_cashier_auto_sale.png meanLum=120.4 nonBlack=100% worldPx=85% colors=233 bytes=1080105 via=SubmitRenderRequest
+PASS p4_cashier_billed_customer_leaves | agents=0 ro2Null=True servedByStaff=1 serveActive=False
+PASS p4_new_day_helper_restock_and_salaries | state=True day=2 cash=131675/131675 glass=12 trend=11 restock=2/20/42350 "Trend 4G +10, Shield Tempered Glass +10" msg="Day 2 started  •  daily expense -₹800  •  staff salaries -₹600  •  Ramesh restocked 2 items for ₹42,350" helperTalking=True toast=True "Ramesh restocked 2 items (+20 pcs) for ₹42,350" ui=True disk=True uiStats="Customers served: 3   •   Walked out: 3 / Sales closed by staff: 1   •   Revenue: ₹11,959 / Salaries paid so far: ₹600 / Daily expense: rent ₹800 + salaries ₹600 = ₹1,400 / Cash in hand: ₹1,31,675" helperInfo="Restocked 2 items (+20 pcs) for ₹42,350 on Day 2. / Trend 4G +10, Shield Tempered Glass +10" helperCard="Walks the shop floor near the stockroom doorway. / Last New Day: Trend 4G +10, Shield Tempered Glass +10  •  spent ₹42,350" cashierCard="On duty at the billing counter. / Sales closed by Priya: 1  •  Revenue: ₹11,959 / She auto-bills the next customer who waits at the counter."
+SHOT p4_14_staff_tab_restock.png meanLum=49.8 nonBlack=100% worldPx=95% colors=248 bytes=492478 via=SubmitRenderRequest
+PASS p4_helper_visible_with_restock_toast | viewport=(0.50,0.52,7.66) helperPos=(-45.90,0.20,-23.05) camPos=(-41.44,2.67,-17.00) toastRem=3.04 toastActive=True toast="Ramesh restocked 2 items (+20 pcs) for ₹42,350"
+SHOT p4_15_helper_restock_toast.png meanLum=108.2 nonBlack=100% worldPx=95% colors=233 bytes=1013043 via=SubmitRenderRequest
+PASS p4_fire_staff_despawns_npcs | reopen=True fireHelper=True fireCashier=True msg="Priya Nair (Cashier) was let go  •  salaries now ₹0 / day" count="0 / 2 hired" salary="Salaries  ₹0 / day" helperNull=True cashierNull=True employees=0 disk=0
+PASS p4_reset_save_restores_fresh_state | state=True session=True disk=True cash=150000 day=1 agents=0 spawned=0 walkoutStat=0 nextSpawn=12.00 staffUi="0 / 2 hired" dayUi="DAY 1" toastActive=False
+PASS p4_auto_spawn_caps_at_3_pack_shoppers | agents=3 spawned=3 active=3 distinct=3 wait=0.24s next=0.63 bad=none
+PASS p4_auto_spawn_pauses_when_player_far | still3=True agents=0 spawned=3 farSpawn0=3 nearNext=0.63 farNext=0.63 player=(57.90,0.10,-29.00)
+PASS p4_shipping_defaults_restored | autoSpawn=True initialDelay=12 interval=14-22 simSpeed=1 cashierDelay=1.2 payDuration=1.5 nextSpawn=11.99 cash=150000 day=1 agents=0
+PASS p4_screenshots_render_world_and_ui | shots=15 minNonBg=85% minColors=198
+PHASE4_TEST_SUMMARY pass=63 fail=0 shots=15
+DONE

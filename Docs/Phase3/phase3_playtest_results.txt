@@ -1,0 +1,51 @@
+PASS scene_refs | pc=True camRig=True areaMgr=True hud=True shopMgr=True shopUi=True built=True mainCam=True canvas=True
+PASS default_shop_name_and_signs | shopName="Phone Shop Simulator" signs=3 hero="PHONE SHOP SIMULATOR" showroom="PHONE SHOP SIMULATOR" warehouse="PHONE SHOP SIMULATOR  •  WAREHOUSE" header="PHONE SHOP SIMULATOR"
+PASS catalog_17_products | count=17 phones=12 accessories=5 valid=True
+PASS new_game_defaults | cash=150000 day=1 items=17 bills=0 stockDefaults=True
+PASS money_grouping_indian | 1234567=12,34,567 150000=1,50,000 999=999 -1500=-1,500 fmt=₹1,50,000
+PASS price_validation | valid=True belowCost=False (Vayu X2: price cannot be below cost ₹12,500) aboveMrp=False (Vayu X2: price cannot be above MRP ₹15,999) unknown=False priceNow=15499
+PASS restock | paid=350 stock 60->70 cash=149650 insufficientRejected=True (Not enough cash: need ₹17,80,000 to restock 100 x Kiran 12 Pro)
+PASS cart_ops | add1=1 addClamped=12 subtotal2=25998 removedOk=True cleared=True
+PASS totals_discount_gst_profit | base=(13648,2082 gst 1041+1041,profit 3468) 10%=(1365,12283,1874,profit 2103) 35%Err="Discount must be between 0% and 30%" stockErr="Not enough stock for Shield Tempered Glass (in stock: 5)" emptyErr="Cart is empty"
+PASS checkout_sale | bill=INV-00001 grand=12283 gst=1874 profit=2103 lines=2 stock nova 12->11 charger 35->34 cash=161933 nextInv=2 statsOk=True
+PASS checkout_rejections | empty="Cart is empty" badPay="Choose payment mode: Cash or UPI" badDisc="Discount must be between 0% and 30%"
+PASS receipt_text | len=627 hasShop=True hasInvoice=True hasGst=True hasGrand=True
+PASS save_load_roundtrip | path=C:/Users/satya/AppData/LocalLow/DefaultCompany/Phone Shop Simulator\phone_shop_save.json exists=True bytes=3383 saves=5 loaded=True cash=161933 bills=1
+PASS corrupt_save_rejected | loadNull=True err="JSON parse error: Missing a name for object member."
+PASS new_day_expense | expense=800 day=2 cash=161133
+PASS shop_computer_zone_prompt | zone=shop_computer/shop_computer prompt="Open Shop Computer" button="OPEN" title=Phone Shop hint="E  —  Open Shop Computer"
+PASS e_key_opens_shop_computer | open=True modal=True opens=1 tab=Stock panelSibling=8 fadeSibling=10 tp=0
+PASS panel_fits_canvas | canvas=1663x1247 window=1621x887 center=(0,0) inside=True scale=0.953
+PASS modal_blocks_player_movement | moved=0.000m pos=(-50.60,0.26,-14.40)
+PASS modal_blocks_e_key_interact | open=True opens=1 tp=0
+PASS stock_tab_rows | price[nova_5g]=₹12,999 stock[acc_glass]=70 pcs
+SHOT p3_01_stock_panel.png meanLum=43.9 nonBlack=100% worldPx=96% colors=175 bytes=476682 via=SubmitRenderRequest
+PASS price_buttons_ui | steps=3/3 plusText=₹15,599 marginAt15599="Margin ₹3,099 (25%)" now=₹15,499
+PASS price_above_mrp_ui_rejected | price=12999 err=True msg="Nova 5G: price cannot be above MRP ₹12,999"
+PASS restock_button_ui | stock 70->80 cash=160783 text=80 pcs msg="Restocked +10 Shield Tempered Glass for ₹350  (stock 80)"
+PASS billing_tab_switch | tab=Billing billingActive=True
+PASS cart_buttons_ui | initial=True plus=3 minus=2 removeOk=True lines=2
+PASS totals_and_discount_ui | totals0=True d5=True max=30 now=5% disc=-₹1,582 gst=₹4,586 grand=₹30,065
+PASS payment_and_customer_ui | payment=UPI customer="Anita Sharma"
+SHOT p3_02_billing_cart.png meanLum=45.2 nonBlack=100% worldPx=96% colors=225 bytes=430920 via=SubmitRenderRequest
+PASS complete_sale_ui | bill=INV-00002 day=2 grand=30065 gst=4586 profit=4685 cash=190848 stock vayu 8->6 chg 34->33 tab=Bills rows=2 receiptOk=True
+SHOT p3_03_receipt.png meanLum=80.0 nonBlack=100% worldPx=96% colors=228 bytes=425376 via=SubmitRenderRequest
+PASS bill_history_select | selected=1 receiptHasInv1=True
+PASS rename_updates_everything | name="Sharma Mobile Hub" header="SHARMA MOBILE HUB" hero="SHARMA MOBILE HUB" showroom="SHARMA MOBILE HUB" warehouse="SHARMA MOBILE HUB  •  WAREHOUSE" savedName="Sharma Mobile Hub"
+PASS rename_validation_ui | shortRejected=True longRejected=True inputLimit=28 name="Sharma Mobile Hub"
+PASS rename_back_to_default | name="Phone Shop Simulator" hero="PHONE SHOP SIMULATOR" showroom="PHONE SHOP SIMULATOR" warehouse="PHONE SHOP SIMULATOR  •  WAREHOUSE"
+PASS save_button_ui | saves 15->16 msg="Game saved • C:/Users/satya/AppData/LocalLow/DefaultCompany/Phone Shop Simulator\phone_shop_save.json"
+PASS new_day_button_ui | day 2->3 cash=190048 savedDay=3 msg="Day 3 started  •  daily expense -₹800"
+PASS reset_save_ui | cash=150000 day=1 bills=0 vayuStock=8 hero="PHONE SHOP SIMULATOR" showroom="PHONE SHOP SIMULATOR" warehouse="PHONE SHOP SIMULATOR  •  WAREHOUSE" uiRows=0
+PASS escape_closes_panel | open=False modal=False active=False
+PASS x_button_closes_panel | reopened=True openAfterX=False
+PASS movement_resumes_after_close | moved=0.48m pos=(-51.08,0.26,-14.40) after=0.17s
+PASS touch_prompt_shop_computer | alpha=0.92 prompt="Open Shop Computer" button="OPEN" hint="Left stick: walk   •   Drag screen: look   •   ENTER / EXIT: door"
+SHOT p3_05_touch_prompt.png meanLum=110.3 nonBlack=100% worldPx=92% colors=253 bytes=1011090 via=SubmitRenderRequest
+PASS touch_open_button_opens_panel | opened=True opens=3 modal=True
+PASS world_signs_in_scene_and_visible | heroViewport=(0.50,0.83,18.3) text="PHONE SHOP SIMULATOR" heroPos=(-45.00,4.09,-10.62)
+SHOT p3_04_world_sign.png meanLum=73.6 nonBlack=100% worldPx=53% colors=284 bytes=999008 via=SubmitRenderRequest
+INFO save file removed after tests; state remains fresh reset shop
+PASS screenshots_render_world_and_ui | shots=5 minWorldPx=53% minColors=175
+PHASE3_TEST_SUMMARY pass=43 fail=0 shots=5
+DONE

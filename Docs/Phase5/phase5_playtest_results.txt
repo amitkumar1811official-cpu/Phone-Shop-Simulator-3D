@@ -1,0 +1,51 @@
+PASS p5_scene_refs | pc=True camRig=True area=True hud=True shop=True ui=True director=True toast=True env=True audio=True home=True visuals=True cam=True canvas=True lights=20 clockText=True bindingRoots=6/6
+PASS p5_upgrade_catalog | count=6 led=LED Glow Signboard/$12000 bad=none
+PASS p5_upgrade_neutral_fresh_state | spawn=1 patience=1 attach=1 askBonus=0 maxDisc=30 expense=800
+PASS p5_upgrade_buy_rules | buy=True cash=138000 dup="Not enough cash: need ₹30,000 for Rooftop Solar Panels" unknown=True poorRej=True poorCash=5000
+PASS p5_upgrade_owned_effects | spawn=0.85 patience=1.25 attach=1.15 askBonus=4 maxDisc=35 expense=500 owned=6 billingSoloDisc=35 billingSoloExp=800
+PASS p5_solar_new_day_expense | solarExpense=500 solarCash=119500 plainExpense=800 plainCash=149200 day=2/2
+PASS p5_discount_cap_35 | t35=ok d4550 g8449 t36="Discount must be between 0% and 35%" tNoUpgrade="Discount must be between 0% and 30%"
+PASS p5_calc_ask_premium_racks | calcAsk(4,35)=8/3 calcAsk(0,30)=8/3 pinned racks=4/3 pinned plain=8/3
+PASS p5_offer_maxpct_35 | max35=Accept/30 max30=Accept default=Accept
+PASS p5_buildrequest_ac_attach_mult | samples=3000 noAc=1509 withAc=1698 ratio=1.125
+PASS p5_save_v3_roundtrip | version=3/3 upgrades=2 music=0.4/False time=21.5 weather=Rain day=2 jsonBytes=2427
+PASS p5_save_v3_disk_and_legacy_v2 | disk=v3 upg=2 musicOn=False diskText=True legacy=True legacyUpg=0 legacyMusic=0.7/True legacyTime=8.0/Sunny liveFresh=True
+PASS p5_env_morning_defaults | hour=8.00 phase=Day weather=Sunny lights=False hud="08:00  •  Sunny  •  Day"
+PASS p5_env_noon | phase=Day daylight=1.00 sun=1.45 exposure=1.15 fog=0.0022 lights=False hud="12:00  •  Sunny  •  Day"
+PASS p5_env_night | phase=Night sun=0.06 exposure=0.30 ambient=0.15 (noon 0.77) lights=20/20 activeGo=20 hud="22:00  •  Sunny  •  Night"
+PASS p5_env_dawn_dusk | dawn=True dusk=True
+PASS p5_env_rain | raining=True particles=365 emitting=True fog=0.0150 (noon 0.0022) sun=0.39 lights=True spawnMult=0.65 rainAudio=True hud="15:00  •  Rain  •  Day"
+PASS p5_env_cloudy_then_sunny | cloudyFog=0.0060 between=True sunCloudy=1.21 afterSunnyParticles=0 rainAudio=False
+PASS p5_env_spawn_interval_scales | day=0.850 led=True night+led=0.850 envMult=1.00 hour=12.0
+PASS p5_env_clock_auto_advance | advanced=0.011h in 1.2s hour=12.00 hud="12:00  •  Sunny  •  Day"
+PASS p5_audio_director_ready | clips=9 keys=bgm_shop,sfx_click,sfx_day,sfx_doorbell,sfx_error,sfx_rain_loop,sfx_register,sfx_success,sfx_upgrade bgmClip=True musicEnabled=True sfxEnabled=True bgmVol=0.385 sfxVol=0.85
+PASS p5_audio_bgm_plays | playing=True mute=False
+PASS p5_audio_click_hooks | playClick=True lastSfx=sfx_click uiClick=True count=3
+PASS p5_audio_event_hooks | bill=INV-00001 149 register=1 upgrade=1 day=1 newDay=2
+PASS p5_audio_doorbell_on_enter | bell=1 phase=<null> waited=1.3s agentsLeft=0
+PASS p5_audio_settings_toggles | off=True on=True vol60=True volBack=True sfxOff=True sfxOn=True bgmPlaying=True music=0.7 sfx=0.85
+PASS p5_home_zone_install | zones=13 bed=home_bed/home_sleep/p15/r1.7 @(64.40,1.00,-52.40) pc=home_computer/home_computer/p15/r1.6 @(52.60,1.00,-54.60)
+PASS p5_home_sleep_blocked_by_cart | slept=False blockedCount=1 day=2 msg="Complete or clear the POS cart before sleeping"
+PASS p5_home_sleep_via_bed_zone | solar=True prompt=True sleepCount=1 day=2->3 cash=97349->96849 expense=500 hour=8.00 weather=Sunny lights=False msg="Good morning! Day 3 started  •  daily expense -₹500"
+PASS p5_visuals_reset_off | active=0 bindings=6 ids=
+PASS p5_home_computer_zone_opens_upgrades_tab | prompt=True open=True tab=Upgrades page=True opens=1 clickSfx=1
+PASS p5_ui_upgrade_cards_fresh | 0 / 6 owned | led_signboard=True ac_comfort=True premium_racks=True billing_pro=True solar_roof=True home_makeover=True 
+PASS p5_ui_buy_led_and_insufficient | buy=True cash=150000->400000 ledLabel="OWNED" count=1 / 6 owned ledVisual=True insuf=True msg="Not enough cash: need ₹30,000 for Rooftop Solar Panels"
+PASS p5_ui_discount_35_after_billing_pro | cap30=True cap35=True pct=0 label="DISCOUNT %  (max 35%)" discValue="₹0"
+PASS p5_ui_audio_buttons | music=70% sfx=85%
+PASS p5_visuals_buy_all_and_reset | bought=True allOn=2 ids=[led_signboard,ac_comfort,premium_racks,solar_roof,billing_pro,home_makeover] afterReset=True reBought=2 (led_signboard,home_makeover)
+PASS p5_shot_day_state | hud="12:00  •  Sunny  •  Day" lights=False rain=False
+SHOT p5_01_shop_day_clock.png meanLum=91.3 nonBlack=100% worldPx=68% colors=385 bytes=952384 via=SubmitRenderRequest
+PASS p5_shot_night_led_state | phase=Night lights=True ledVisual=True hud="22:00  •  Sunny  •  Night"
+SHOT p5_02_shop_night_led.png meanLum=45.2 nonBlack=100% worldPx=50% colors=296 bytes=642921 via=SubmitRenderRequest
+PASS p5_shot_rain_state | particles=570 emitting=True hud="15:00  •  Rain  •  Day"
+SHOT p5_03_rain_street.png meanLum=65.7 nonBlack=100% worldPx=56% colors=313 bytes=810931 via=SubmitRenderRequest
+PASS p5_shot_upgrades_tab_state | open=True tab=Upgrades owned=2 / 6 owned
+SHOT p5_04_upgrades_tab.png meanLum=45.9 nonBlack=100% worldPx=52% colors=311 bytes=481054 via=SubmitRenderRequest
+PASS p5_shot_bed_prompt_state | prompt=Sleep — start next day hintPrompt=True lights=True makeover=True
+SHOT p5_05_home_bedroom_sleep.png meanLum=63.5 nonBlack=100% worldPx=75% colors=143 bytes=817584 via=SubmitRenderRequest
+PASS p5_shot_home_makeover_state | phase=Night lights=True makeover=True
+SHOT p5_06_home_makeover.png meanLum=59.9 nonBlack=100% worldPx=90% colors=203 bytes=852669 via=SubmitRenderRequest
+PASS p5_screenshots_render_world_and_ui | shots=6 minNonBg=50% minColors=143
+PHASE5_TEST_SUMMARY pass=43 fail=0 shots=6
+DONE

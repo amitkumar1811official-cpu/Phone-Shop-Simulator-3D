@@ -1,0 +1,71 @@
+PASS scene_refs | pc=True camRig=True areaMgr=True hud=True mainCam=True uiCam=True canvas=True
+PASS collider_counts | mesh=372 box=195 capsule=100
+PASS layers | World=6 Player=7 playerGoLayer=7 camMask=64
+PASS landscape_16_9_view | projectOrientation=[default=AutoRotation portrait=False portraitUD=False landscapeLeft=True landscapeRight=True] capture=1280x720 ratio=16:9
+PASS editor_hud_hides_touch_controls | isTouchPlatform=False touchControls=False joystickActive=False interactUIActive=False hint="WASD / Arrows: walk / turn   •   Drag mouse: look   •   E: door"
+PASS spawn_position | pos=(-41.00,0.10,-3.60) grounded=True camDist=4.10
+PASS spawn_title_bazaar | title=Bazaar prompt=<none> hudLoc=Bazaar
+PASS camera_behind_player | camPos=(-41.00,2.52,0.38) delta=(0.00,2.41,3.98)
+PASS animator_start_idle | ctrl=PlayerAnimator state=2081823275
+SHOT p2_01_spawn_street.png meanLum=87.7 nonBlack=100% worldPx=73% colors=293 bytes=917485 via=SubmitRenderRequest
+PASS wall_blocks_player | start=(-46.00,0.29,-9.30) end=(-46.00,0.26,-10.48) movedTowardShop=1.18 (front wall Unity z=-11.00)
+PASS shop_enter_prompt | has=True prompt=Enter Phone Shop button=ENTER title=Bazaar
+PASS desktop_hint_shows_prompt | hint="E  —  Enter Phone Shop" interactUIActive=False joystickActive=False
+SHOT p2_02_shop_prompt.png meanLum=107.9 nonBlack=100% worldPx=95% colors=305 bytes=970767 via=SubmitRenderRequest
+PASS touch_layout_shows_controls | alpha=0.93 promptText=Enter Phone Shop btn=ENTER hint="Left stick: walk / turn   •   Drag screen: look   •   ENTER / EXIT: door"
+PASS touch_controls_fit_without_overlap | canvas=1663x1247 pillX=461..791 btnX=540..712 half=831x624
+SHOT p2_03_shop_prompt_touch.png meanLum=107.9 nonBlack=100% worldPx=95% colors=326 bytes=974207 via=SubmitRenderRequest
+PASS joystick_exists | instance=True
+PASS joystick_pointer_right | screen=640x480 c=(73, 72) r=(112, 72) value=(1.00, 0.00) knob=(90.0, 0.0)
+PASS joystick_pointer_up | u=(73, 110) value=(0.00, 1.00)
+PASS joystick_release_resets | value=(0.00, 0.00) knob=(0.0, 0.0)
+PASS shop_enter_teleport | tp=1 zone=shop_enter pos=(-41.00,0.28,-12.45) fade=0.00
+PASS shop_inside_state | title=Phone Shop hudLoc=Phone Shop prompt=Exit Phone Shop button=EXIT
+PASS player_facing_into_shop | yaw=180.0
+PASS touch_layout_shows_exit | alpha=1.00 prompt=Exit Phone Shop btn=EXIT
+PASS single_camera_world_plus_ui | canvasCam=Main Camera camMask=-1 planeDistance=0.30 near=0.15
+SHOT p2_04_shop_inside_touch.png meanLum=100.0 nonBlack=100% worldPx=98% colors=249 bytes=839540 via=SubmitRenderRequest
+PASS desktop_hides_touch_controls | touchControls=False joystickActive=False interactUIActive=False hint="E  —  Exit Phone Shop"
+SHOT p2_05_shop_inside_desktop.png meanLum=98.4 nonBlack=100% worldPx=97% colors=236 bytes=835792 via=SubmitRenderRequest
+SHOT p2_06_shop_walk.png meanLum=123.2 nonBlack=100% worldPx=71% colors=241 bytes=959710 via=SubmitRenderRequest
+PASS shop_walk_moves | start=(-41.00,0.28,-12.45) end=(-41.00,0.26,-17.13) moved=4.68
+PASS animator_walk_state | stateWalk=True param=3.40 currentSpeed=3.40
+PASS shop_prompt_clears_when_deeper | promptClearedAtZ=-14.98 wait=0.64s hint="WASD / Arrows: walk / turn   •   Drag mouse: look   •   E: door"
+PASS animator_returns_idle | stateIdle=True param=0.000
+PASS camera_inside_shop_range | camDist=4.10 camPos=(-41.00,2.67,-13.15) player=(-41.00,0.26,-17.13)
+PASS shop_exit_teleport | promptOk=True interacted=True zone=shop_exit pos=(-41.00,0.24,-8.40)
+PASS shop_exit_back_to_bazaar | title=Bazaar hudLoc=Bazaar
+PASS shop_doorway_walkthrough | pos=(-41.00,0.26,-14.00) title=Phone Shop (doorway Unity x -42.6..-39.4, z=-11.0)
+PASS home_enter_prompt | has=True prompt=Enter Home title=Bazaar pos=(57.90,0.10,-36.20)
+PASS desktop_hint_home_prompt | hint="E  —  Enter Home"
+SHOT p2_07_home_prompt.png meanLum=89.0 nonBlack=100% worldPx=82% colors=197 bytes=1007783 via=SubmitRenderRequest
+PASS home_enter_teleport | zone=home_enter pos=(58.20,0.26,-41.45)
+PASS pc_e_key_enters_home | eKeyStarted=True zone=home_enter
+PASS home_inside_state | title=My Home hudLoc=My Home prompt=Exit Home hint="E  —  Exit Home"
+SHOT p2_08_home_inside.png meanLum=82.7 nonBlack=100% worldPx=79% colors=155 bytes=835801 via=SubmitRenderRequest
+PASS home_exit_teleport | zone=home_exit pos=(57.90,0.10,-36.00) title=Bazaar
+PASS ware_enter_prompt | has=True prompt=Enter Warehouse title=Bazaar pos=(115.50,0.21,11.60) hint="E  —  Enter Warehouse"
+SHOT p2_09_warehouse_prompt.png meanLum=95.2 nonBlack=100% worldPx=99% colors=255 bytes=913903 via=SubmitRenderRequest
+PASS ware_enter_teleport | zone=ware_enter pos=(115.50,0.26,16.60)
+PASS ware_inside_state | title=Warehouse hudLoc=Warehouse prompt=Exit Warehouse
+PASS ware_facing_into_building | yaw=0.0
+SHOT p2_10_warehouse_inside.png meanLum=112.2 nonBlack=100% worldPx=61% colors=190 bytes=1116368 via=SubmitRenderRequest
+SHOT p2_11_warehouse_walk.png meanLum=111.5 nonBlack=100% worldPx=99% colors=194 bytes=1108110 via=SubmitRenderRequest
+PASS warehouse_walk_moves | start=(115.50,0.26,16.60) end=(115.50,0.26,21.68) moved=5.08 camDist=4.10
+PASS ware_exit_teleport | zone=ware_exit pos=(115.50,0.21,11.50) title=Bazaar
+PASS warehouse_shutter_walkthrough | pos=(115.50,0.26,19.86) title=Warehouse (shutter Unity x 109.5..121.5, z=+14.0)
+PASS house_door_walkthrough | pos=(58.20,0.26,-44.45) title=My Home (house door Unity x 58.2, z=-39.6)
+PASS tree_blocks_player | tree=Tree_TREE3D_Park_04 at=(69.30,0.00,43.00) playerEnd=(70.06,0.19,43.00) dist=0.76 notPastTrunk=True (capsule r=0.42 + player r=0.28)
+PASS camera_orbit_drag | yaw 180.0 -> 217.8
+PASS player_eyelash_alpha_clip | Player_Std_Eyelash alphaClip=1 alphatest=True baseMap=True
+PASS player_scalp_alpha_clip | Player_Classic_Taper_Scalp alphaClip=1 alphatest=True baseMap=True
+SHOT p2_12_player_front.png meanLum=100.1 nonBlack=100% worldPx=60% colors=427 bytes=1051524 via=SubmitRenderRequest
+PASS chase_cam_turns_with_player | playerYaw 180.0 -> 116.6 camYaw=116.6 diff=0.00 behindDot=1.000 movedXZ=0.000
+PASS chase_cam_follows_walk_forward | moved=1.85m alongFacing=1.000 facingYaw=116.6 camYaw=116.6 diff=0.00 behindDot=1.000 pos=(-39.35,0.10,-2.83)
+PASS chase_cam_steers_with_curve | yawTurned=33.7 moved=1.37m camYaw=82.9 playerYaw=82.9 diff=0.00 behindDot=1.000
+PASS chase_cam_free_look_then_recenters | lookOffset=45.9deg afterDrag, recentered=0.10deg after 2.35s behindDot=1.000
+PASS chase_cam_turn_beats_look_offset | lookOffset=43.1deg turnYaw=46.2deg camDiff=0.00 behindDot=1.000
+PASS chase_cam_backpedal_stays_behind | backMoved=1.06m alongFacing=-1.00 yawDrift=0.00 camDiff=0.00 behindDot=1.000 pos=(-45.00,0.10,-0.94)
+PASS screenshots_render_world_and_ui | shots=12 minWorldPx=60% minColors=155 (fails if world missing / blank background)
+PHASE2_TEST_SUMMARY pass=57 fail=0 shots=12
+DONE

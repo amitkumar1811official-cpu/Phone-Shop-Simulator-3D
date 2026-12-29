@@ -1,0 +1,66 @@
+# ---------------------------------------------------------------
+# Phone Shop Simulator 3D - git ignore
+# Keep the repository light: Unity caches, local builds, backups
+# and raw third-party source packs stay on your machine.
+# ---------------------------------------------------------------
+
+# ---- Unity generated (Unity/PhoneShopSimulator) ----
+/Unity/PhoneShopSimulator/[Ll]ibrary/
+/Unity/PhoneShopSimulator/[Tt]emp/
+/Unity/PhoneShopSimulator/[Oo]bj/
+/Unity/PhoneShopSimulator/[Ll]ogs/
+/Unity/PhoneShopSimulator/[Uu]ser[Ss]ettings/
+/Unity/PhoneShopSimulator/[Mm]emoryCaptures/
+/Unity/PhoneShopSimulator/[Rr]ecordings/
+/Unity/PhoneShopSimulator/.vs/
+/Unity/PhoneShopSimulator/.vscode/
+/Unity/PhoneShopSimulator/*.csproj
+/Unity/PhoneShopSimulator/*.slnx
+/Unity/PhoneShopSimulator/*.sln
+/Unity/PhoneShopSimulator/*.unityproj
+/Unity/PhoneShopSimulator/*.suo
+/Unity/PhoneShopSimulator/*.user
+/Unity/PhoneShopSimulator/*.userprefs
+/Unity/PhoneShopSimulator/*.pidb
+/Unity/PhoneShopSimulator/*.booproj
+/Unity/PhoneShopSimulator/*.svd
+/Unity/PhoneShopSimulator/*.pdb
+/Unity/PhoneShopSimulator/*.mdb
+/Unity/PhoneShopSimulator/*.opendb
+/Unity/PhoneShopSimulator/*.VC.db
+/Unity/PhoneShopSimulator/sysinfo.txt
+/Unity/PhoneShopSimulator/build_phase6.ps1
+/Unity/PhoneShopSimulator/run_phase6.ps1
+/Unity/.vscode/
+
+# ---- Unity / build outputs ----
+*.apk
+*.aab
+*.unitypackage
+*.app
+crashlytics-build.properties
+[Bb]uild/
+[Bb]uilds/
+*.stackdump
+
+# ---- Project-specific heavy / local-only folders (not in git) ----
+/Backups/
+/Builds/
+/Models/
+/Intro BGM/
+/Tune Trouble Animation/
+/YouTube_Intro_Blender/
+/Blender/exports/
+/Blender/previews/
+/Blender/_test_core.blend
+/Blender/scripts/_*.py
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+
+# ---- OS / editors ----
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.swp

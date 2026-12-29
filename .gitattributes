@@ -1,0 +1,29 @@
+# Normalise line endings for text files
+* text=auto eol=lf
+
+# Windows scripts keep CRLF
+*.ps1 text eol=crlf
+*.bat text eol=crlf
+*.cmd text eol=crlf
+
+# Unity YAML assets are text (LF)
+*.unity text eol=lf
+*.prefab text eol=lf
+*.asset text eol=lf
+*.mat text eol=lf
+*.meta text eol=lf
+*.controller text eol=lf
+*.anim text eol=lf
+*.inputactions text eol=lf
+
+# Binary assets
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.fbx binary
+*.FBX binary
+*.wav binary
+*.ogg binary
+*.mp3 binary
+*.dll binary
+*.exe binary
